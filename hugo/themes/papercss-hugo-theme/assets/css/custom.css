@@ -71,3 +71,26 @@ table td {
 .to-top a:visited {
   color: var(--primary);
 }
+
+/* color scheme toggle */
+@media only screen and (min-width: 769px) {
+  nav ul.inline li.color-scheme-item {
+    position: relative;
+    top: -0.3rem;
+  }
+}
+.color-scheme-item .form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+}
+.color-scheme-item .form-group .paper-switch-label,
+.color-scheme-item .form-group .paper-switch {
+  float: none;
+  border: none;
+  margin-top: 0;
+  margin-bottom: 0;
+}

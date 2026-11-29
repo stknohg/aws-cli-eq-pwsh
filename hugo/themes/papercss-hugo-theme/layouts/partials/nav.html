@@ -14,6 +14,15 @@
       {{ range .Site.Menus.nav }}
         <li><a href="{{ .URL }}">{{ .Name }}</a></li>
       {{ end }}
+        <li class="color-scheme-item">
+          <div class="form-group">
+            <label for="color-scheme-toggle" class="paper-switch-label">Darkmode</label>
+            <label class="paper-switch">
+              <input id="color-scheme-toggle" name="color-scheme-toggle" type="checkbox" aria-label="ダークモード切り替え">
+              <span class="paper-switch-slider round"></span>
+            </label>
+          </div>
+        </li>
       </ul>
     </div>
   </div>

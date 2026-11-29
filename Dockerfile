@@ -30,9 +30,10 @@ RUN apt-get update \
     # Install hugo 
     && dpkg -i /tmp/hugo_linux.deb && rm /tmp/hugo_linux.deb \
     # clean up
-    && apt-get autoclean && apt-get clean \
-    # Install AWSPowerShell.NetCore module
-    && pwsh -c "Install-Module AWSPowerShell.NetCore -Force"
+    && apt-get autoclean && apt-get clean
+
+# Install AWSPowerShell.NetCore module
+RUN pwsh -c "Install-Module AWSPowerShell.NetCore -Force"
 
 # Added customized groff command
 COPY ./generator/groff /usr/local/bin/groff

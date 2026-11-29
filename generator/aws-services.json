@@ -935,6 +935,12 @@
     "Url": "https://aws.amazon.com/elasticloadbalancing/",
     "Note": ""
   },
+  "elb-proxy": {
+    "Prefix": "ELBP",
+    "Name": "Elastic Load Balancing for Envoy",
+    "Url": "https://aws.amazon.com/elasticloadbalancing/elbproxy/",
+    "Note": ""
+  },
   "elbv2": {
     "Prefix": "ELB2",
     "Name": "Elastic Load Balancing",

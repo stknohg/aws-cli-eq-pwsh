@@ -1,6 +1,6 @@
 ---
 title: support
-date: 2026-11-23
+date: 2026-11-29
 description: aws support (AWS Support) command/cmdlet list.
 ---
 

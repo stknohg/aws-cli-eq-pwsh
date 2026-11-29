@@ -1,6 +1,6 @@
 ---
 title: amplifyuibuilder
-date: 2026-11-23
+date: 2026-11-29
 description: aws amplifyuibuilder (AWS Amplify UI Builder) command/cmdlet list.
 ---
 

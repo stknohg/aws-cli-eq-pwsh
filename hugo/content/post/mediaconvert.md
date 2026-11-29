@@ -1,6 +1,6 @@
 ---
 title: mediaconvert
-date: 2026-11-23
+date: 2026-11-29
 description: aws mediaconvert (AWS Elemental MediaConvert) command/cmdlet list.
 ---
 

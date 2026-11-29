@@ -1,6 +1,6 @@
 ---
 title: endusermessaging
-date: 2026-11-23
+date: 2026-11-29
 description: aws endusermessaging (AWS End User Messaging) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: rtbfabric
-date: 2026-11-23
+date: 2026-11-29
 description: aws rtbfabric (AWS RTB Fabric) command/cmdlet list.
 ---
 

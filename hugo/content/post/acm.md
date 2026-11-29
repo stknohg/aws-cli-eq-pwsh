@@ -1,6 +1,6 @@
 ---
 title: acm
-date: 2026-11-23
+date: 2026-11-29
 description: aws acm (AWS Certificate Manager) command/cmdlet list.
 ---
 

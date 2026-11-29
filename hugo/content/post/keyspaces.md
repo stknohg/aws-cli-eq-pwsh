@@ -1,6 +1,6 @@
 ---
 title: keyspaces
-date: 2026-11-23
+date: 2026-11-29
 description: aws keyspaces (Amazon Keyspaces) command/cmdlet list.
 ---
 

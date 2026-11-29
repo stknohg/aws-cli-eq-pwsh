@@ -1,6 +1,6 @@
 ---
 title: marketplace-discovery
-date: 2026-11-23
+date: 2026-11-29
 description: aws marketplace-discovery (AWS Marketplace Discovery) command/cmdlet list.
 ---
 

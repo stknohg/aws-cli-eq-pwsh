@@ -1,6 +1,6 @@
 ---
 title: fms
-date: 2026-11-23
+date: 2026-11-29
 description: aws fms (AWS Firewall Manager) command/cmdlet list.
 ---
 

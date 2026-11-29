@@ -1,6 +1,6 @@
 ---
 title: backupsearch
-date: 2026-11-23
+date: 2026-11-29
 description: aws backupsearch (AWS Backup) command/cmdlet list.
 ---
 

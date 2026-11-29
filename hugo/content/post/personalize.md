@@ -1,6 +1,6 @@
 ---
 title: personalize
-date: 2026-11-23
+date: 2026-11-29
 description: aws personalize (Amazon Personalize) command/cmdlet list.
 ---
 

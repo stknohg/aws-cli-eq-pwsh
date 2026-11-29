@@ -1,6 +1,6 @@
 ---
 title: kinesis
-date: 2026-11-23
+date: 2026-11-29
 description: aws kinesis (Amazon Kinesis) command/cmdlet list.
 ---
 

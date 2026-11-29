@@ -1,6 +1,6 @@
 ---
 title: iot-data
-date: 2026-11-23
+date: 2026-11-29
 description: aws iot-data (AWS IoT-Data) command/cmdlet list.
 ---
 

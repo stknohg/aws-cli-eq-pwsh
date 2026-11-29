@@ -1,6 +1,6 @@
 ---
 title: amp
-date: 2026-11-23
+date: 2026-11-29
 description: aws amp (Amazon Managed Service for Prometheus) command/cmdlet list.
 ---
 

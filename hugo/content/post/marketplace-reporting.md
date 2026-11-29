@@ -1,6 +1,6 @@
 ---
 title: marketplace-reporting
-date: 2026-11-23
+date: 2026-11-29
 description: aws marketplace-reporting (AWS Marketplace Reporting) command/cmdlet list.
 ---
 

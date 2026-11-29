@@ -1,6 +1,6 @@
 ---
 title: connectscheduling
-date: 2026-11-23
+date: 2026-11-29
 description: aws connectscheduling (Amazon Connect Scheduling) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: opensearchserverless
-date: 2026-11-23
+date: 2026-11-29
 description: aws opensearchserverless (Amazon OpenSearch Serverless) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: lambda-web
-date: 2026-11-23
+date: 2026-11-29
 description: aws lambda-web (AWS Lambda Web Functions) command/cmdlet list.
 ---
 

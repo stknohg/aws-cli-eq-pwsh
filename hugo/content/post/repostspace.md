@@ -1,6 +1,6 @@
 ---
 title: repostspace
-date: 2026-11-23
+date: 2026-11-29
 description: aws repostspace (AWS re:Post Private) command/cmdlet list.
 ---
 

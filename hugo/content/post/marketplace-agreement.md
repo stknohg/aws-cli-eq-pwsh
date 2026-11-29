@@ -1,6 +1,6 @@
 ---
 title: marketplace-agreement
-date: 2026-11-23
+date: 2026-11-29
 description: aws marketplace-agreement (AWS Marketplace Agreement Service) command/cmdlet list.
 ---
 

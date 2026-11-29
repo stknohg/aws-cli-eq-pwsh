@@ -1,6 +1,6 @@
 ---
 title: bedrock-agent-runtime
-date: 2026-11-23
+date: 2026-11-29
 description: aws bedrock-agent-runtime (Agents for Amazon Bedrock) command/cmdlet list.
 ---
 

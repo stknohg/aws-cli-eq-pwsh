@@ -1,6 +1,6 @@
 ---
 title: mediapackage
-date: 2026-11-23
+date: 2026-11-29
 description: aws mediapackage (AWS Elemental MediaPackage) command/cmdlet list.
 ---
 

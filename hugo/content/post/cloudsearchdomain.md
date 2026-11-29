@@ -1,6 +1,6 @@
 ---
 title: cloudsearchdomain
-date: 2026-11-23
+date: 2026-11-29
 description: aws cloudsearchdomain (Amazon CloudSearch) command/cmdlet list.
 ---
 

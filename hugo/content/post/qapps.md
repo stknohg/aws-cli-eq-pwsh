@@ -1,6 +1,6 @@
 ---
 title: qapps
-date: 2026-11-23
+date: 2026-11-29
 description: aws qapps (Amazon Q Apps) command/cmdlet list.
 ---
 

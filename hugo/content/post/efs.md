@@ -1,6 +1,6 @@
 ---
 title: efs
-date: 2026-11-23
+date: 2026-11-29
 description: aws efs (Amazon Elastic File System) command/cmdlet list.
 ---
 

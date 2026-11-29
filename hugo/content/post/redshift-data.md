@@ -1,6 +1,6 @@
 ---
 title: redshift-data
-date: 2026-11-23
+date: 2026-11-29
 description: aws redshift-data (Amazon Redshift) command/cmdlet list.
 ---
 

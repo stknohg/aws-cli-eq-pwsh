@@ -1,6 +1,6 @@
 ---
 title: agent-registry-control
-date: 2026-11-23
+date: 2026-11-29
 description: aws agent-registry-control (AWS Agent Registry Control Plane) command/cmdlet list.
 ---
 

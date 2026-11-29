@@ -1,6 +1,6 @@
 ---
 title: appfabric
-date: 2026-11-23
+date: 2026-11-29
 description: aws appfabric (AWS AppFabric) command/cmdlet list.
 ---
 

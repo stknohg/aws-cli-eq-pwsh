@@ -1,6 +1,6 @@
 ---
 title: auditmanager
-date: 2026-11-23
+date: 2026-11-29
 description: aws auditmanager (AWS Audit Manager) command/cmdlet list.
 ---
 

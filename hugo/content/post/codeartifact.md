@@ -1,6 +1,6 @@
 ---
 title: codeartifact
-date: 2026-11-23
+date: 2026-11-29
 description: aws codeartifact (AWS Artifact) command/cmdlet list.
 ---
 

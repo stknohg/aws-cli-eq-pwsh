@@ -1,6 +1,6 @@
 ---
 title: datazone
-date: 2026-11-23
+date: 2026-11-29
 description: aws datazone (Amazon DataZone) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: detective
-date: 2026-11-23
+date: 2026-11-29
 description: aws detective (Amazon Detective) command/cmdlet list.
 ---
 

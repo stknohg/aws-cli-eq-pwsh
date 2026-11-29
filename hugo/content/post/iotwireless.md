@@ -1,6 +1,6 @@
 ---
 title: iotwireless
-date: 2026-11-23
+date: 2026-11-29
 description: aws iotwireless (AWS IoT Wireless) command/cmdlet list.
 ---
 

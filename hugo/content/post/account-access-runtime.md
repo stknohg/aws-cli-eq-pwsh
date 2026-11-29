@@ -1,6 +1,6 @@
 ---
 title: account-access-runtime
-date: 2026-11-23
+date: 2026-11-29
 description: aws account-access-runtime (Account Access Runtime API) command/cmdlet list.
 ---
 

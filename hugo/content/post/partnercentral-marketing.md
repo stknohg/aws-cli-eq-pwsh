@@ -1,6 +1,6 @@
 ---
 title: partnercentral-marketing
-date: 2026-11-23
+date: 2026-11-29
 description: aws partnercentral-marketing (AWS Partner Central Marketing API) command/cmdlet list.
 ---
 

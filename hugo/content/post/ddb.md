@@ -1,6 +1,6 @@
 ---
 title: ddb
-date: 2026-11-23
+date: 2026-11-29
 description: aws ddb (Amazon DynamoDB) command/cmdlet list.
 ---
 

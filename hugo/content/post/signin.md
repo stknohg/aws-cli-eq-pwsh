@@ -1,6 +1,6 @@
 ---
 title: signin
-date: 2026-11-23
+date: 2026-11-29
 description: aws signin (AWS Sign-In) command/cmdlet list.
 ---
 

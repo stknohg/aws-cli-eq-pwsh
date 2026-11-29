@@ -1,6 +1,6 @@
 ---
 title: apiportal
-date: 2026-11-23
+date: 2026-11-29
 description: aws apiportal (Amazon API Gateway Portals) command/cmdlet list.
 ---
 

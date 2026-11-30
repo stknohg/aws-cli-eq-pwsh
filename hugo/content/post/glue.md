@@ -1,6 +1,6 @@
 ---
 title: glue
-date: 2026-11-29
+date: 2026-11-30
 description: aws glue (AWS Glue) command/cmdlet list.
 ---
 
@@ -123,6 +123,7 @@ description: aws glue (AWS Glue) command/cmdlet list.
 |[aws glue get-blueprint-run](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-blueprint-run.html)|[Get-GLUEBlueprintRun](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEBlueprintRun.html)|
 |[aws glue get-blueprint-runs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-blueprint-runs.html)|[Get-GLUEBlueprintRunList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEBlueprintRunList.html)|
 |[aws glue get-catalog](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-catalog.html)|[Get-GLUECatalog](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUECatalog.html)|
+|[aws glue get-catalog-discovery](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-catalog-discovery.html)|[Get-GLUECatalogDiscovery](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUECatalogDiscovery.html)|
 |[aws glue get-catalog-import-status](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-catalog-import-status.html)|[Get-GLUECatalogImportStatus](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUECatalogImportStatus.html)|
 |[aws glue get-catalogs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-catalogs.html)|[Get-GLUECatalogList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUECatalogList.html)|
 |[aws glue get-classifier](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-classifier.html)|[Get-GLUEClassifier](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEClassifier.html)|
@@ -167,6 +168,7 @@ description: aws glue (AWS Glue) command/cmdlet list.
 |[aws glue get-job-runs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-job-runs.html)|[Get-GLUEJobRunList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEJobRunList.html)|
 |[aws glue get-job-upgrade-analysis](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-job-upgrade-analysis.html)|[Get-GLUEJobUpgradeAnalysis](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEJobUpgradeAnalysis.html)|
 |[aws glue get-jobs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-jobs.html)|[Get-GLUEJobList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEJobList.html)|
+|[aws glue get-lineage-node](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-lineage-node.html)|[Get-GLUELineageNode](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUELineageNode.html)|
 |[aws glue get-mapping](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-mapping.html)|[Get-GLUEMapping](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEMapping.html)|
 |[aws glue get-materialized-view-refresh-task-run](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-materialized-view-refresh-task-run.html)|[Get-GLUEMaterializedViewRefreshTaskRun](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEMaterializedViewRefreshTaskRun.html)|
 |[aws glue get-ml-task-run](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-ml-task-run.html)|[Get-GLUEMLTaskRun](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEMLTaskRun.html)|
@@ -191,6 +193,7 @@ description: aws glue (AWS Glue) command/cmdlet list.
 |[aws glue get-statement](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-statement.html)|[Get-GLUEStatement](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEStatement.html)|
 |[aws glue get-system-logs-for-job-run](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-system-logs-for-job-run.html)|[Get-GLUESystemLogsForJobRun](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUESystemLogsForJobRun.html)|
 |[aws glue get-system-logs-for-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-system-logs-for-session.html)|[Get-GLUESystemLogsForSession](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUESystemLogsForSession.html)|
+|[aws glue get-system-table](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-system-table.html)|[Get-GLUESystemTable](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUESystemTable.html)|
 |[aws glue get-table](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-table.html)|[Get-GLUETable](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUETable.html)|
 |[aws glue get-table-optimizer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-table-optimizer.html)|[Get-GLUETableOptimizer](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUETableOptimizer.html)|
 |[aws glue get-table-version](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/get-table-version.html)|[Get-GLUETableVersion](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUETableVersion.html)|
@@ -246,9 +249,11 @@ description: aws glue (AWS Glue) command/cmdlet list.
 |[aws glue list-usage-profiles](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/list-usage-profiles.html)|[Get-GLUEUsageProfileList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEUsageProfileList.html)|
 |[aws glue list-workflows](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/list-workflows.html)|[Get-GLUEWorkflowList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-GLUEWorkflowList.html)|
 |[aws glue modify-integration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/modify-integration.html)|[Edit-GLUEIntegration](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-GLUEIntegration.html)|
+|[aws glue post-lineage-event](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/post-lineage-event.html)|[Send-GLUELineageEvent](https://docs.aws.amazon.com/powershell/latest/reference/items/Send-GLUELineageEvent.html)|
 |[aws glue publish-data-quality-result-v2](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/publish-data-quality-result-v2.html)|[Publish-GLUEDataQualityResultV2](https://docs.aws.amazon.com/powershell/latest/reference/items/Publish-GLUEDataQualityResultV2.html)|
 |[aws glue put-asset](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-asset.html)|[Write-GLUEAsset](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-GLUEAsset.html)|
 |[aws glue put-attachment](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-attachment.html)|[Write-GLUEAttachment](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-GLUEAttachment.html)|
+|[aws glue put-catalog-discovery](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-catalog-discovery.html)|[Write-GLUECatalogDiscovery](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-GLUECatalogDiscovery.html)|
 |[aws glue put-data-catalog-encryption-settings](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-data-catalog-encryption-settings.html)|[Set-GLUEDataCatalogEncryptionSetting](https://docs.aws.amazon.com/powershell/latest/reference/items/Set-GLUEDataCatalogEncryptionSetting.html)|
 |[aws glue put-data-catalog-export-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-data-catalog-export-configuration.html)|[Write-GLUEDataCatalogExportConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-GLUEDataCatalogExportConfiguration.html)|
 |[aws glue put-data-quality-profile-annotation](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/put-data-quality-profile-annotation.html)|[Write-GLUEDataQualityProfileAnnotation](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-GLUEDataQualityProfileAnnotation.html)|
@@ -319,6 +324,7 @@ description: aws glue (AWS Glue) command/cmdlet list.
 |[aws glue update-registry](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-registry.html)|[Update-GLUERegistry](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUERegistry.html)|
 |[aws glue update-schema](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-schema.html)|[Update-GLUESchema](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUESchema.html)|
 |[aws glue update-source-control-from-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-source-control-from-job.html)|[Update-GLUESourceControlFromJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUESourceControlFromJob.html)|
+|[aws glue update-system-table](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-system-table.html)|[Update-GLUESystemTable](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUESystemTable.html)|
 |[aws glue update-table](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-table.html)|[Update-GLUETable](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUETable.html)|
 |[aws glue update-table-optimizer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-table-optimizer.html)|[Update-GLUETableOptimizer](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUETableOptimizer.html)|
 |[aws glue update-trigger](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/glue/update-trigger.html)|[Update-GLUETrigger](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-GLUETrigger.html)|

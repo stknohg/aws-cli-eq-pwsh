@@ -1,6 +1,6 @@
 ---
 title: chime-sdk-messaging
-date: 2026-11-29
+date: 2026-11-30
 description: aws chime-sdk-messaging (Amazon Chime) command/cmdlet list.
 ---
 

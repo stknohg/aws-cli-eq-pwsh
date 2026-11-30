@@ -1,6 +1,6 @@
 ---
 title: configservice
-date: 2026-11-29
+date: 2026-11-30
 description: aws configservice (AWS Config) command/cmdlet list.
 ---
 

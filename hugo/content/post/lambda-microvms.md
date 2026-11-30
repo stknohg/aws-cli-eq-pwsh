@@ -1,6 +1,6 @@
 ---
 title: lambda-microvms
-date: 2026-11-29
+date: 2026-11-30
 description: aws lambda-microvms (AWS Lambda MicroVMs) command/cmdlet list.
 ---
 

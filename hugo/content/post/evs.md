@@ -1,6 +1,6 @@
 ---
 title: evs
-date: 2026-11-29
+date: 2026-11-30
 description: aws evs (Amazon Elastic VMware Service) command/cmdlet list.
 ---
 

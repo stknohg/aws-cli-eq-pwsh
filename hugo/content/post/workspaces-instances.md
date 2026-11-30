@@ -1,6 +1,6 @@
 ---
 title: workspaces-instances
-date: 2026-11-29
+date: 2026-11-30
 description: aws workspaces-instances (Amazon WorkSpaces Instances) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: backup-gateway
-date: 2026-11-29
+date: 2026-11-30
 description: aws backup-gateway (AWS Backup) command/cmdlet list.
 ---
 

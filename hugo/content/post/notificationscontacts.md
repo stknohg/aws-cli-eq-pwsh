@@ -1,6 +1,6 @@
 ---
 title: notificationscontacts
-date: 2026-11-29
+date: 2026-11-30
 description: aws notificationscontacts (AWS User Notifications Contacts) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: cloudformation
-date: 2026-11-29
+date: 2026-11-30
 description: aws cloudformation (AWS CloudFormation) command/cmdlet list.
 ---
 

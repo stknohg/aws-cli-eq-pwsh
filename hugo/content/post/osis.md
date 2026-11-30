@@ -1,6 +1,6 @@
 ---
 title: osis
-date: 2026-11-29
+date: 2026-11-30
 description: aws osis (Amazon OpenSearch Ingestion) command/cmdlet list.
 ---
 

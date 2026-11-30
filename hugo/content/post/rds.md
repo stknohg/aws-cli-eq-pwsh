@@ -1,6 +1,6 @@
 ---
 title: rds
-date: 2026-11-29
+date: 2026-11-30
 description: aws rds (Amazon Relational Database Service) command/cmdlet list.
 ---
 

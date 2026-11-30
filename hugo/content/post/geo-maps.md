@@ -1,6 +1,6 @@
 ---
 title: geo-maps
-date: 2026-11-29
+date: 2026-11-30
 description: aws geo-maps (Amazon Location Service Maps V2) command/cmdlet list.
 ---
 

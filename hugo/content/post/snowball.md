@@ -1,6 +1,6 @@
 ---
 title: snowball
-date: 2026-11-29
+date: 2026-11-30
 description: aws snowball (AWS Snow Family) command/cmdlet list.
 ---
 

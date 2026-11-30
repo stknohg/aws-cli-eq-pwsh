@@ -1,6 +1,6 @@
 ---
 title: amplifybackend
-date: 2026-11-29
+date: 2026-11-30
 description: aws amplifybackend (AWS Amplify Backend) command/cmdlet list.
 ---
 

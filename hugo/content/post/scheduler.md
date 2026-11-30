@@ -1,6 +1,6 @@
 ---
 title: scheduler
-date: 2026-11-29
+date: 2026-11-30
 description: aws scheduler (Amazon EventBridge Scheduler) command/cmdlet list.
 ---
 

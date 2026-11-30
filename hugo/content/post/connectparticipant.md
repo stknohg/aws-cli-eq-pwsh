@@ -1,6 +1,6 @@
 ---
 title: connectparticipant
-date: 2026-11-29
+date: 2026-11-30
 description: aws connectparticipant (Amazon Connect Participant Service) command/cmdlet list.
 ---
 

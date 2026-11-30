@@ -1,6 +1,6 @@
 ---
 title: bcm-data-exports
-date: 2026-11-29
+date: 2026-11-30
 description: aws bcm-data-exports (Data Exports for AWS Billing and Cost Management) command/cmdlet list.
 ---
 

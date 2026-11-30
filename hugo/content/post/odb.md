@@ -1,6 +1,6 @@
 ---
 title: odb
-date: 2026-11-29
+date: 2026-11-30
 description: aws odb (Oracle Database@AWS) command/cmdlet list.
 ---
 

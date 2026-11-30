@@ -1,6 +1,6 @@
 ---
 title: gamelift
-date: 2026-11-29
+date: 2026-11-30
 description: aws gamelift (Amazon GameLift) command/cmdlet list.
 ---
 

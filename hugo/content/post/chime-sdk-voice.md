@@ -1,6 +1,6 @@
 ---
 title: chime-sdk-voice
-date: 2026-11-29
+date: 2026-11-30
 description: aws chime-sdk-voice (Amazon Chime) command/cmdlet list.
 ---
 

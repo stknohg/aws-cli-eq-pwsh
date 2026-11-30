@@ -1,6 +1,6 @@
 ---
 title: pipes
-date: 2026-11-29
+date: 2026-11-30
 description: aws pipes (Amazon EventBridge Pipes) command/cmdlet list.
 ---
 

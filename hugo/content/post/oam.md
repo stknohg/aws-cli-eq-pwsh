@@ -1,6 +1,6 @@
 ---
 title: oam
-date: 2026-11-29
+date: 2026-11-30
 description: aws oam (Amazon CloudWatch Observability Access Manager) command/cmdlet list.
 ---
 

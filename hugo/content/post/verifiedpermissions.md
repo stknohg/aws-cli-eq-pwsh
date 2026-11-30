@@ -1,6 +1,6 @@
 ---
 title: verifiedpermissions
-date: 2026-11-29
+date: 2026-11-30
 description: aws verifiedpermissions (Amazon Verified Permissions) command/cmdlet list.
 ---
 

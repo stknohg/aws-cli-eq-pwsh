@@ -1,6 +1,6 @@
 ---
 title: ivs-realtime
-date: 2026-11-29
+date: 2026-11-30
 description: aws ivs-realtime (Amazon Interactive Video Service RealTime) command/cmdlet list.
 ---
 

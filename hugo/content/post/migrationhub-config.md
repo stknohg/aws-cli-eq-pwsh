@@ -1,6 +1,6 @@
 ---
 title: migrationhub-config
-date: 2026-11-29
+date: 2026-11-30
 description: aws migrationhub-config (AWS Migration Hub Config) command/cmdlet list.
 ---
 

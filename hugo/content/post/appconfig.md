@@ -1,6 +1,6 @@
 ---
 title: appconfig
-date: 2026-11-29
+date: 2026-11-30
 description: aws appconfig (AWS AppConfig) command/cmdlet list.
 ---
 

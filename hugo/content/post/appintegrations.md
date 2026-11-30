@@ -1,6 +1,6 @@
 ---
 title: appintegrations
-date: 2026-11-29
+date: 2026-11-30
 description: aws appintegrations (Amazon AppIntegrations APIs) command/cmdlet list.
 ---
 

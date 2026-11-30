@@ -1,6 +1,6 @@
 ---
 title: apigatewaymanagementapi
-date: 2026-11-29
+date: 2026-11-30
 description: aws apigatewaymanagementapi (Amazon API Gateway Management) command/cmdlet list.
 ---
 

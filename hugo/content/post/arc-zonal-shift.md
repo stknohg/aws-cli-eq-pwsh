@@ -1,6 +1,6 @@
 ---
 title: arc-zonal-shift
-date: 2026-11-29
+date: 2026-11-30
 description: aws arc-zonal-shift (Amazon Route 53 Application Recovery Controller) command/cmdlet list.
 ---
 

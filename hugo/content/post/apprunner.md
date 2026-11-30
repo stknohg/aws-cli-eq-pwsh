@@ -1,6 +1,6 @@
 ---
 title: apprunner
-date: 2026-11-29
+date: 2026-11-30
 description: aws apprunner (AWS App Runner) command/cmdlet list.
 ---
 

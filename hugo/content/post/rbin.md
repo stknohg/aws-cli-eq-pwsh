@@ -1,6 +1,6 @@
 ---
 title: rbin
-date: 2026-11-29
+date: 2026-11-30
 description: aws rbin (Recycle Bin) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: devops-guru
-date: 2026-11-29
+date: 2026-11-30
 description: aws devops-guru (Amazon DevOps Guru) command/cmdlet list.
 ---
 

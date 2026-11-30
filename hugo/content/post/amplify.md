@@ -1,6 +1,6 @@
 ---
 title: amplify
-date: 2026-11-29
+date: 2026-11-30
 description: aws amplify (AWS Amplify) command/cmdlet list.
 ---
 

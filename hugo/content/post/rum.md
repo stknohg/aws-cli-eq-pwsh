@@ -1,6 +1,6 @@
 ---
 title: rum
-date: 2026-11-29
+date: 2026-11-30
 description: aws rum (Real-User Monitoring for Amazon CloudWatch) command/cmdlet list.
 ---
 

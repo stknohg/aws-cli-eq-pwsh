@@ -1,6 +1,6 @@
 ---
 title: sagemaker-edge
-date: 2026-11-29
+date: 2026-11-30
 description: aws sagemaker-edge (Amazon SageMaker Edge Manager) command/cmdlet list.
 ---
 

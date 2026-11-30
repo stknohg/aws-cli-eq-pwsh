@@ -1,6 +1,6 @@
 ---
 title: codeguruprofiler
-date: 2026-11-29
+date: 2026-11-30
 description: aws codeguruprofiler (Amazon CodeGuru Profiler) command/cmdlet list.
 ---
 

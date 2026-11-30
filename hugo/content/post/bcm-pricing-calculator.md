@@ -1,6 +1,6 @@
 ---
 title: bcm-pricing-calculator
-date: 2026-11-29
+date: 2026-11-30
 description: aws bcm-pricing-calculator (AWS Billing and Cost Management Pricing Calculator) command/cmdlet list.
 ---
 

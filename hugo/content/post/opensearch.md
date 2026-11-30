@@ -1,6 +1,6 @@
 ---
 title: opensearch
-date: 2026-11-29
+date: 2026-11-30
 description: aws opensearch (Amazon OpenSearch Service) command/cmdlet list.
 ---
 

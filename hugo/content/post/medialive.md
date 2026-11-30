@@ -1,6 +1,6 @@
 ---
 title: medialive
-date: 2026-11-29
+date: 2026-11-30
 description: aws medialive (AWS Elemental MediaLive) command/cmdlet list.
 ---
 

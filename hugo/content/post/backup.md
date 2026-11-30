@@ -1,6 +1,6 @@
 ---
 title: backup
-date: 2026-11-29
+date: 2026-11-30
 description: aws backup (AWS Backup) command/cmdlet list.
 ---
 
@@ -21,6 +21,7 @@ description: aws backup (AWS Backup) command/cmdlet list.
 |[aws backup create-backup-vault](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-backup-vault.html)|[New-BAKBackupVault](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKBackupVault.html)|
 |[aws backup create-framework](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-framework.html)|[New-BAKFramework](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKFramework.html)|
 |[aws backup create-legal-hold](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-legal-hold.html)|[New-BAKLegalHold](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKLegalHold.html)|
+|[aws backup create-local-backup-vault](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-local-backup-vault.html)|[New-BAKLocalBackupVault](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKLocalBackupVault.html)|
 |[aws backup create-logically-air-gapped-backup-vault](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-logically-air-gapped-backup-vault.html)|[New-BAKLogicallyAirGappedBackupVault](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKLogicallyAirGappedBackupVault.html)|
 |[aws backup create-report-plan](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-report-plan.html)|[New-BAKReportPlan](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKReportPlan.html)|
 |[aws backup create-restore-access-backup-vault](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/create-restore-access-backup-vault.html)|[New-BAKRestoreAccessBackupVault](https://docs.aws.amazon.com/powershell/latest/reference/items/New-BAKRestoreAccessBackupVault.html)|
@@ -104,6 +105,7 @@ description: aws backup (AWS Backup) command/cmdlet list.
 |[aws backup list-scan-job-summaries](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/list-scan-job-summaries.html)|[Get-BAKScanJobSummaryList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BAKScanJobSummaryList.html)|
 |[aws backup list-scan-jobs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/list-scan-jobs.html)|[Get-BAKScanJobList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BAKScanJobList.html)|
 |[aws backup list-tags](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/list-tags.html)|[Get-BAKResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BAKResourceTag.html)|
+|[aws backup list-tags](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/list-tags.html)|[Get-BAKXResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BAKXResourceTag.html)|
 |[aws backup list-tiering-configurations](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/list-tiering-configurations.html)|[Get-BAKTieringConfigurationList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BAKTieringConfigurationList.html)|
 |[aws backup put-backup-vault-access-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/put-backup-vault-access-policy.html)|[Write-BAKBackupVaultAccessPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-BAKBackupVaultAccessPolicy.html)|
 |[aws backup put-backup-vault-lock-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/put-backup-vault-lock-configuration.html)|[Write-BAKBackupVaultLockConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-BAKBackupVaultLockConfiguration.html)|
@@ -117,9 +119,11 @@ description: aws backup (AWS Backup) command/cmdlet list.
 |[aws backup start-scan-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/start-scan-job.html)|[Start-BAKScanJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-BAKScanJob.html)|
 |[aws backup stop-backup-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/stop-backup-job.html)|[Stop-BAKBackupJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-BAKBackupJob.html)|
 |[aws backup tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/tag-resource.html)|[Add-BAKResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-BAKResourceTag.html)|
+|[aws backup tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/tag-resource.html)|[Add-BAKXResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-BAKXResourceTag.html)|
 |[aws backup tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/tag-resource.html)|[Add-BUGWResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-BUGWResourceTag.html)|
 |[aws backup tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/tag-resource.html)|[Add-BAKSResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-BAKSResourceTag.html)|
 |[aws backup untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/untag-resource.html)|[Remove-BAKResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-BAKResourceTag.html)|
+|[aws backup untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/untag-resource.html)|[Remove-BAKXResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-BAKXResourceTag.html)|
 |[aws backup untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/untag-resource.html)|[Remove-BUGWResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-BUGWResourceTag.html)|
 |[aws backup untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/untag-resource.html)|[Remove-BAKSResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-BAKSResourceTag.html)|
 |[aws backup update-backup-plan](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/backup/update-backup-plan.html)|[Update-BAKBackupPlan](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-BAKBackupPlan.html)|

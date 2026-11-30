@@ -1,6 +1,6 @@
 ---
 title: chatbot
-date: 2026-11-29
+date: 2026-11-30
 description: aws chatbot (AWS Chatbot) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: supplychain
-date: 2026-11-29
+date: 2026-11-30
 description: aws supplychain (AWS Supply Chain) command/cmdlet list.
 ---
 

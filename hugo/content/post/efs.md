@@ -1,6 +1,6 @@
 ---
 title: efs
-date: 2026-11-29
+date: 2026-11-30
 description: aws efs (Amazon Elastic File System) command/cmdlet list.
 ---
 
@@ -15,6 +15,7 @@ description: aws efs (Amazon Elastic File System) command/cmdlet list.
 |----|----|
 |[aws efs create-access-point](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/create-access-point.html)|[New-EFSAccessPoint](https://docs.aws.amazon.com/powershell/latest/reference/items/New-EFSAccessPoint.html)|
 |[aws efs create-file-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/create-file-system.html)|[New-EFSFileSystem](https://docs.aws.amazon.com/powershell/latest/reference/items/New-EFSFileSystem.html)|
+|[aws efs create-mount-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/create-mount-session.html)|[New-EFSMountSession](https://docs.aws.amazon.com/powershell/latest/reference/items/New-EFSMountSession.html)|
 |[aws efs create-mount-target](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/create-mount-target.html)|[New-EFSMountTarget](https://docs.aws.amazon.com/powershell/latest/reference/items/New-EFSMountTarget.html)|
 |[aws efs create-replication-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/create-replication-configuration.html)|[New-EFSReplicationConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/New-EFSReplicationConfiguration.html)|
 |[aws efs delete-access-point](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/efs/delete-access-point.html)|[Remove-EFSAccessPoint](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-EFSAccessPoint.html)|

@@ -1,6 +1,6 @@
 ---
 title: sns
-date: 2026-11-29
+date: 2026-11-30
 description: aws sns (Amazon Simple Notification Service) command/cmdlet list.
 ---
 

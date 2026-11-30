@@ -1,6 +1,6 @@
 ---
 title: mediatailor
-date: 2026-11-29
+date: 2026-11-30
 description: aws mediatailor (AWS Elemental MediaTailor) command/cmdlet list.
 ---
 

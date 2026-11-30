@@ -1,6 +1,6 @@
 ---
 title: chime
-date: 2026-11-29
+date: 2026-11-30
 description: aws chime (Amazon Chime) command/cmdlet list.
 ---
 

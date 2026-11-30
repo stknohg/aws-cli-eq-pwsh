@@ -1,6 +1,6 @@
 ---
 title: kafkaconnect
-date: 2026-11-29
+date: 2026-11-30
 description: aws kafkaconnect (Amazon Managed Streaming for Kafka Connect) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: compute-optimizer-automation
-date: 2026-11-29
+date: 2026-11-30
 description: aws compute-optimizer-automation (AWS Compute Optimizer Automation) command/cmdlet list.
 ---
 

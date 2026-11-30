@@ -1,6 +1,6 @@
 ---
 title: stepfunctions
-date: 2026-11-29
+date: 2026-11-30
 description: aws stepfunctions (AWS Step Functions) command/cmdlet list.
 ---
 

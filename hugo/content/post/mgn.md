@@ -1,6 +1,6 @@
 ---
 title: mgn
-date: 2026-11-29
+date: 2026-11-30
 description: aws mgn (AWS Application Migration Service) command/cmdlet list.
 ---
 

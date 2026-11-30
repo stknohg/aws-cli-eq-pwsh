@@ -1,6 +1,6 @@
 ---
 title: waf-regional
-date: 2026-11-29
+date: 2026-11-30
 description: aws waf-regional (AWS WAF Classic Regional) command/cmdlet list.
 ---
 

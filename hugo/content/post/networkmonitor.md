@@ -1,6 +1,6 @@
 ---
 title: networkmonitor
-date: 2026-11-29
+date: 2026-11-30
 description: aws networkmonitor (Amazon CloudWatch Network Monitor) command/cmdlet list.
 ---
 

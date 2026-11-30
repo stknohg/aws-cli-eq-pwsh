@@ -1,6 +1,6 @@
 ---
 title: neptune
-date: 2026-11-29
+date: 2026-11-30
 description: aws neptune (Amazon Neptune) command/cmdlet list.
 ---
 

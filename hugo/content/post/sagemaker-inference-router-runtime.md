@@ -1,6 +1,6 @@
 ---
 title: sagemaker-inference-router-runtime
-date: 2026-11-29
+date: 2026-11-30
 description: aws sagemaker-inference-router-runtime (Amazon SageMaker Inference Router Runtime) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: emr
-date: 2026-11-29
+date: 2026-11-30
 description: aws emr (Amazon EMR) command/cmdlet list.
 ---
 
@@ -46,6 +46,7 @@ description: aws emr (Amazon EMR) command/cmdlet list.
 |[aws emr get-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/get-session.html)|[Get-EMRSession](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRSession.html)|
 |[aws emr get-session-endpoint](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/get-session-endpoint.html)|[Get-EMRSessionEndpoint](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRSessionEndpoint.html)|
 |[aws emr get-studio-session-mapping](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/get-studio-session-mapping.html)|[Get-EMRStudioSessionMapping](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRStudioSessionMapping.html)|
+|[aws emr get-system-tables-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/get-system-tables-configuration.html)|[Get-EMRSystemTablesConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRSystemTablesConfiguration.html)|
 |[aws emr install-applications](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/install-applications.html)||
 |[aws emr list-clusters](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/list-clusters.html)|[Get-EMRClusterList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRClusterList.html)|
 |[aws emr list-instance-fleets](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/list-instance-fleets.html)|[Get-EMRInstanceFleetList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EMRInstanceFleetList.html)|
@@ -67,6 +68,7 @@ description: aws emr (Amazon EMR) command/cmdlet list.
 |[aws emr put-auto-termination-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/put-auto-termination-policy.html)|[Write-EMRAutoTerminationPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-EMRAutoTerminationPolicy.html)|
 |[aws emr put-block-public-access-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/put-block-public-access-configuration.html)|[Write-EMRBlockPublicAccessConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-EMRBlockPublicAccessConfiguration.html)|
 |[aws emr put-managed-scaling-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/put-managed-scaling-policy.html)|[Write-EMRManagedScalingPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-EMRManagedScalingPolicy.html)|
+|[aws emr put-system-tables-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/put-system-tables-configuration.html)|[Write-EMRSystemTablesConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-EMRSystemTablesConfiguration.html)|
 |[aws emr remove-auto-scaling-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/remove-auto-scaling-policy.html)|[Remove-EMRAutoScalingPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-EMRAutoScalingPolicy.html)|
 |[aws emr remove-auto-termination-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/remove-auto-termination-policy.html)|[Remove-EMRAutoTerminationPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-EMRAutoTerminationPolicy.html)|
 |[aws emr remove-managed-scaling-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/emr/remove-managed-scaling-policy.html)|[Remove-EMRManagedScalingPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-EMRManagedScalingPolicy.html)|

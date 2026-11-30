@@ -1,6 +1,6 @@
 ---
 title: textract
-date: 2026-11-29
+date: 2026-11-30
 description: aws textract (Amazon Textract) command/cmdlet list.
 ---
 

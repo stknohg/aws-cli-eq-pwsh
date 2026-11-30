@@ -1,6 +1,6 @@
 ---
 title: keyspacesstreams
-date: 2026-11-29
+date: 2026-11-30
 description: aws keyspacesstreams (Amazon Keyspaces Streams API) command/cmdlet list.
 ---
 

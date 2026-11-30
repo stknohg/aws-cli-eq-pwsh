@@ -1,6 +1,6 @@
 ---
 title: emr-containers
-date: 2026-11-29
+date: 2026-11-30
 description: aws emr-containers (Amazon EMR on Amazon EKS) command/cmdlet list.
 ---
 

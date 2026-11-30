@@ -1,6 +1,6 @@
 ---
 title: migrationhuborchestrator
-date: 2026-11-29
+date: 2026-11-30
 description: aws migrationhuborchestrator (AWS Migration Hub Orchestrator) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: arc-region-switch
-date: 2026-11-29
+date: 2026-11-30
 description: aws arc-region-switch (Amazon Route 53 Application Recovery Controller) command/cmdlet list.
 ---
 

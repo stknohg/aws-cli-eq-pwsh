@@ -1,6 +1,6 @@
 ---
 title: AWS CLI -eq PowerShell
-date: 2026-11-29
+date: 2026-11-30
 description: This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 ---
 
@@ -8,8 +8,8 @@ This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 
 ### Version
 
-* [AWS CLI](https://aws.amazon.com/cli/): 2.42.5 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
-* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.346 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
+* [AWS CLI](https://aws.amazon.com/cli/): 2.42.7 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
+* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.348 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
 
 ### Contents
 
@@ -41,6 +41,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon API Gateway](https://aws.amazon.com/api-gateway/)|[apigatewayv2]({{%relref "post/apigatewayv2.md" %}})|AG2||
 |[Amazon API Gateway Portals](https://aws.amazon.com/api-gateway/)|[apiportal]({{%relref "post/apiportal.md" %}})|APIP||
 |[AWS AppConfig](https://docs.aws.amazon.com/systems-manager/latest/userguide/appconfig.html)|[appconfig]({{%relref "post/appconfig.md" %}})|APPC||
+|[AWS AppConfig Cloud Extension](https://docs.aws.amazon.com/systems-manager/latest/userguide/appconfig.html)|[appconfigcloudextension]({{%relref "post/appconfigcloudextension.md" %}})|APPCE||
 |[AWS AppConfig Data](https://docs.aws.amazon.com/systems-manager/latest/userguide/appconfig.html)|[appconfigdata]({{%relref "post/appconfigdata.md" %}})|ACD||
 |[AWS AppFabric](https://aws.amazon.com/appfabric/)|[appfabric]({{%relref "post/appfabric.md" %}})|AFAB||
 |[Amazon AppFlow](https://aws.amazon.com/appflow/)|[appflow]({{%relref "post/appflow.md" %}})|AF||
@@ -50,6 +51,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon CloudWatch Application Signals](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html)|[application-signals]({{%relref "post/application-signals.md" %}})|CWAS||
 |[AWS Application Cost Profiler](https://aws.amazon.com/aws-cost-management/aws-application-cost-profiler/)|[applicationcostprofiler]({{%relref "post/applicationcostprofiler.md" %}})|ACP||
 |[AWS App Mesh](https://aws.amazon.com/app-mesh/)|[appmesh]({{%relref "post/appmesh.md" %}})|AMSH||
+|[AWS App Monetization](https://aws.amazon.com/app-monetization/)|[appmonetization]({{%relref "post/appmonetization.md" %}})|APPM||
 |[AWS App Runner](https://aws.amazon.com/apprunner/)|[apprunner]({{%relref "post/apprunner.md" %}})|AAR||
 |[Amazon WorkSpaces Applications](https://aws.amazon.com/workspaces/applications/)|[appstream]({{%relref "post/appstream.md" %}})|APS|Formerly Amazon AppStream 2.0|
 |[AWS AppSync](https://aws.amazon.com/appsync/)|[appsync]({{%relref "post/appsync.md" %}})|ASYN||
@@ -62,6 +64,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[AWS Auto Scaling](https://aws.amazon.com/autoscaling/)|[autoscaling-plans]({{%relref "post/autoscaling-plans.md" %}})|ASP||
 |[AWS B2B Data Interchange](https://aws.amazon.com/b2b-data-interchange/)|[b2bi]({{%relref "post/b2bi.md" %}})|B2BI||
 |[AWS Backup](https://aws.amazon.com/backup/)|[backup]({{%relref "post/backup.md" %}})|BAK||
+|[AWS Backup External](https://aws.amazon.com/backup/)|[backup-external]({{%relref "post/backup-external.md" %}})|BAKX||
 |[AWS Backup](https://aws.amazon.com/backup/)|[backup-gateway]({{%relref "post/backup-gateway.md" %}})|BUGW|Backup gateway|
 |[AWS Backup](https://aws.amazon.com/backup/)|[backupsearch]({{%relref "post/backupsearch.md" %}})|BAKS|Backup Search|
 |[AWS Batch](https://aws.amazon.com/batch/)|[batch]({{%relref "post/batch.md" %}})|BAT||
@@ -94,6 +97,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[AWS Cloud9](https://aws.amazon.com/cloud9/)|[cloud9]({{%relref "post/cloud9.md" %}})|C9||
 |[AWS Cloud Control API](https://aws.amazon.com/cloudcontrolapi/)|[cloudcontrol]({{%relref "post/cloudcontrol.md" %}})|CCA||
 |[Amazon Cloud Directory](https://aws.amazon.com/cloud-directory/)|[clouddirectory]({{%relref "post/clouddirectory.md" %}})|CDIR||
+|[AWS Systems Manager Cloud Extensions](https://aws.amazon.com/systems-manager/cloudextensions/)|[cloudextensions]({{%relref "post/cloudextensions.md" %}})|CEXT||
 |[AWS CloudFormation](https://aws.amazon.com/cloudformation/)|[cloudformation]({{%relref "post/cloudformation.md" %}})|CFN||
 |[CloudFront KeyValueStore](https://aws.amazon.com/cloudfront/)|[cloudfront]({{%relref "post/cloudfront.md" %}})|CFKV||
 |[Amazon CloudFront](https://aws.amazon.com/cloudfront/)|[cloudfront-keyvaluestore]({{%relref "post/cloudfront-keyvaluestore.md" %}})|CF||
@@ -137,6 +141,8 @@ This site is created by automatic generation. For that reason, some content may 
 |[AWS Control Catalog](https://aws.amazon.com/controltower/)|[controlcatalog]({{%relref "post/controlcatalog.md" %}})|CLCAT||
 |[AWS Control Tower](https://aws.amazon.com/controltower/)|[controltower]({{%relref "post/controltower.md" %}})|ACT||
 |[AWS Cost Optimization Hub](https://aws.amazon.com/aws-cost-management/cost-optimization-hub/)|[cost-optimization-hub]({{%relref "post/cost-optimization-hub.md" %}})|COH||
+|[AWS IAM CredentialBroker](https://aws.amazon.com/iam/credential-broker/)|[credentialbroker]({{%relref "post/credentialbroker.md" %}})|IAMCR||
+|[AWS IAM CredentialBroker Control](https://aws.amazon.com/iam/credential-broker/)|[credentialbroker-control]({{%relref "post/credentialbroker-control.md" %}})|IAMCB||
 |[AWS Cost and Usage Report](https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/)|[cur]({{%relref "post/cur.md" %}})|CUR||
 |[Amazon Connect Customer Profiles](https://aws.amazon.com/connect/)|[customer-profiles]({{%relref "post/customer-profiles.md" %}})|CPF||
 |[AWS Glue DataBrew](https://aws.amazon.com/glue/features/databrew/)|[databrew]({{%relref "post/databrew.md" %}})|GDB||

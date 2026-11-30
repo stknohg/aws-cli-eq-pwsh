@@ -1,6 +1,6 @@
 ---
 title: codecatalyst
-date: 2026-11-29
+date: 2026-11-30
 description: aws codecatalyst (Amazon CodeCatalyst) command/cmdlet list.
 ---
 

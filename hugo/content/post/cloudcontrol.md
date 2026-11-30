@@ -1,6 +1,6 @@
 ---
 title: cloudcontrol
-date: 2026-11-29
+date: 2026-11-30
 description: aws cloudcontrol (AWS Cloud Control API) command/cmdlet list.
 ---
 

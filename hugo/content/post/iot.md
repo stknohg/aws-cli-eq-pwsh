@@ -1,6 +1,6 @@
 ---
 title: iot
-date: 2026-11-29
+date: 2026-11-30
 description: aws iot (AWS IoT) command/cmdlet list.
 ---
 

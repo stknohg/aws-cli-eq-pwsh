@@ -1,6 +1,6 @@
 ---
 title: events
-date: 2026-11-29
+date: 2026-11-30
 description: aws events (Amazon CloudWatch Events) command/cmdlet list.
 ---
 

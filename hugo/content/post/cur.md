@@ -1,6 +1,6 @@
 ---
 title: cur
-date: 2026-11-29
+date: 2026-11-30
 description: aws cur (AWS Cost and Usage Report) command/cmdlet list.
 ---
 

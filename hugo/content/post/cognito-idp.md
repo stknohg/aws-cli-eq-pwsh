@@ -1,6 +1,6 @@
 ---
 title: cognito-idp
-date: 2026-11-29
+date: 2026-11-30
 description: aws cognito-idp (Amazon Cognito Identity Provider) command/cmdlet list.
 ---
 

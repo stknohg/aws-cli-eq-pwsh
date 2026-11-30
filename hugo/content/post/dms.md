@@ -1,6 +1,6 @@
 ---
 title: dms
-date: 2026-11-29
+date: 2026-11-30
 description: aws dms (AWS Database Migration Service) command/cmdlet list.
 ---
 

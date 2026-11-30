@@ -1,6 +1,6 @@
 ---
 title: marketplace-catalog
-date: 2026-11-29
+date: 2026-11-30
 description: aws marketplace-catalog (AWS Marketplace Catalog Service) command/cmdlet list.
 ---
 

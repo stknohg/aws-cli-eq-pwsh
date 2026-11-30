@@ -1,6 +1,6 @@
 ---
 title: security-ir
-date: 2026-11-29
+date: 2026-11-30
 description: aws security-ir (AWS Security Incident Response) command/cmdlet list.
 ---
 

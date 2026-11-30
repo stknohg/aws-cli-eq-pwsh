@@ -1,6 +1,6 @@
 ---
 title: connectcases
-date: 2026-11-29
+date: 2026-11-30
 description: aws connectcases (Amazon Connect Cases) command/cmdlet list.
 ---
 

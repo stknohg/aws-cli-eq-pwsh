@@ -1,6 +1,6 @@
 ---
 title: s3api
-date: 2026-11-29
+date: 2026-11-30
 description: aws s3api (Amazon S3) command/cmdlet list.
 ---
 
@@ -46,6 +46,7 @@ description: aws s3api (Amazon S3) command/cmdlet list.
 |[aws s3api get-bucket-acl](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-acl.html)|[Get-S3BucketACL](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketACL.html)|
 |[aws s3api get-bucket-analytics-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-analytics-configuration.html)|[Get-S3BucketAnalyticsConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketAnalyticsConfiguration.html)|
 |[aws s3api get-bucket-cors](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-cors.html)|[Get-S3CORSConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3CORSConfiguration.html)|
+|[aws s3api get-bucket-default-storage-class](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-default-storage-class.html)|[Get-S3BucketDefaultStorageClass](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketDefaultStorageClass.html)|
 |[aws s3api get-bucket-encryption](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-encryption.html)|[Get-S3BucketEncryption](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketEncryption.html)|
 |[aws s3api get-bucket-intelligent-tiering-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-intelligent-tiering-configuration.html)|[Get-S3BucketIntelligentTieringConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketIntelligentTieringConfiguration.html)|
 |[aws s3api get-bucket-inventory-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-bucket-inventory-configuration.html)|[Get-S3BucketInventoryConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3BucketInventoryConfiguration.html)|
@@ -73,6 +74,7 @@ description: aws s3api (Amazon S3) command/cmdlet list.
 |[aws s3api get-object-retention](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-object-retention.html)|[Get-S3ObjectRetention](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3ObjectRetention.html)|
 |[aws s3api get-object-tagging](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-object-tagging.html)|[Get-S3ObjectTagSet](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3ObjectTagSet.html)|
 |[aws s3api get-object-torrent](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-object-torrent.html)||
+|[aws s3api get-part](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-part.html)||
 |[aws s3api get-public-access-block](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/get-public-access-block.html)|[Get-S3PublicAccessBlock](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3PublicAccessBlock.html)|
 |[aws s3api head-bucket](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/head-bucket.html)|[Get-S3ObjectMetadata](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3ObjectMetadata.html)|
 |[aws s3api head-object](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/head-object.html)|[Get-S3ObjectMetadata](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-S3ObjectMetadata.html)|
@@ -93,6 +95,7 @@ description: aws s3api (Amazon S3) command/cmdlet list.
 |[aws s3api put-bucket-acl](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-acl.html)|[Set-S3BucketACL](https://docs.aws.amazon.com/powershell/latest/reference/items/Set-S3BucketACL.html)|
 |[aws s3api put-bucket-analytics-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-analytics-configuration.html)|[Write-S3BucketAnalyticsConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-S3BucketAnalyticsConfiguration.html)|
 |[aws s3api put-bucket-cors](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-cors.html)|[Write-S3CORSConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-S3CORSConfiguration.html)|
+|[aws s3api put-bucket-default-storage-class](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-default-storage-class.html)|[Write-S3BucketDefaultStorageClass](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-S3BucketDefaultStorageClass.html)|
 |[aws s3api put-bucket-encryption](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-encryption.html)|[Set-S3BucketEncryption](https://docs.aws.amazon.com/powershell/latest/reference/items/Set-S3BucketEncryption.html)|
 |[aws s3api put-bucket-intelligent-tiering-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-intelligent-tiering-configuration.html)|[Write-S3BucketIntelligentTieringConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-S3BucketIntelligentTieringConfiguration.html)|
 |[aws s3api put-bucket-inventory-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3api/put-bucket-inventory-configuration.html)|[Write-S3BucketInventoryConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-S3BucketInventoryConfiguration.html)|

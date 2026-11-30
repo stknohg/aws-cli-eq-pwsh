@@ -1,6 +1,6 @@
 ---
 title: workmailmessageflow
-date: 2026-11-29
+date: 2026-11-30
 description: aws workmailmessageflow (Amazon WorkMail Message Flow) command/cmdlet list.
 ---
 

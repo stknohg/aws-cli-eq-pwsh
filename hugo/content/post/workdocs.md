@@ -1,6 +1,6 @@
 ---
 title: workdocs
-date: 2026-11-29
+date: 2026-11-30
 description: aws workdocs (Amazon WorkDocs) command/cmdlet list.
 ---
 

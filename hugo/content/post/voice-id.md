@@ -1,6 +1,6 @@
 ---
 title: voice-id
-date: 2026-11-29
+date: 2026-11-30
 description: aws voice-id (Amazon Connect Voice ID) command/cmdlet list.
 ---
 

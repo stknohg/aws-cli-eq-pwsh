@@ -1,6 +1,6 @@
 ---
 title: partnercentral-benefits
-date: 2026-11-29
+date: 2026-11-30
 description: aws partnercentral-benefits (AWS Partner Central Benefits Service) command/cmdlet list.
 ---
 

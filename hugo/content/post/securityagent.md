@@ -1,6 +1,6 @@
 ---
 title: securityagent
-date: 2026-11-29
+date: 2026-11-30
 description: aws securityagent (AWS Security Agent) command/cmdlet list.
 ---
 

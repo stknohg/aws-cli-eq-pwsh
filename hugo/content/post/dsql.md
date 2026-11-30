@@ -1,6 +1,6 @@
 ---
 title: dsql
-date: 2026-11-29
+date: 2026-11-30
 description: aws dsql (Amazon Aurora DSQL) command/cmdlet list.
 ---
 

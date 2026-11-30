@@ -1,6 +1,6 @@
 ---
 title: appstream
-date: 2026-11-29
+date: 2026-11-30
 description: aws appstream (Amazon WorkSpaces Applications) command/cmdlet list.
 ---
 

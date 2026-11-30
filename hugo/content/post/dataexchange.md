@@ -1,6 +1,6 @@
 ---
 title: dataexchange
-date: 2026-11-29
+date: 2026-11-30
 description: aws dataexchange (AWS Data Exchange) command/cmdlet list.
 ---
 

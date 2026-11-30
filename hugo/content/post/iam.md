@@ -1,6 +1,6 @@
 ---
 title: iam
-date: 2026-11-29
+date: 2026-11-30
 description: aws iam (AWS Identity and Access Management) command/cmdlet list.
 ---
 

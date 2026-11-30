@@ -1,6 +1,6 @@
 ---
 title: s3files
-date: 2026-11-29
+date: 2026-11-30
 description: aws s3files (Amazon S3 Files) command/cmdlet list.
 ---
 
@@ -15,6 +15,7 @@ description: aws s3files (Amazon S3 Files) command/cmdlet list.
 |----|----|
 |[aws s3files create-access-point](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/create-access-point.html)|[New-S3FAccessPoint](https://docs.aws.amazon.com/powershell/latest/reference/items/New-S3FAccessPoint.html)|
 |[aws s3files create-file-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/create-file-system.html)|[New-S3FFileSystem](https://docs.aws.amazon.com/powershell/latest/reference/items/New-S3FFileSystem.html)|
+|[aws s3files create-mount-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/create-mount-session.html)|[New-S3FMountSession](https://docs.aws.amazon.com/powershell/latest/reference/items/New-S3FMountSession.html)|
 |[aws s3files create-mount-target](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/create-mount-target.html)|[New-S3FMountTarget](https://docs.aws.amazon.com/powershell/latest/reference/items/New-S3FMountTarget.html)|
 |[aws s3files delete-access-point](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/delete-access-point.html)|[Remove-S3FAccessPoint](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-S3FAccessPoint.html)|
 |[aws s3files delete-file-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3files/delete-file-system.html)|[Remove-S3FFileSystem](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-S3FFileSystem.html)|

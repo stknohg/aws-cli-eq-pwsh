@@ -125,6 +125,12 @@
     "Url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/appconfig.html",
     "Note": ""
   },
+  "appconfigcloudextension": {
+    "Prefix": "APPCE",
+    "Name": "AWS AppConfig Cloud Extension",
+    "Url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/appconfig.html",
+    "Note": ""
+  },
   "appconfigdata": {
     "Prefix": "ACD",
     "Name": "AWS AppConfig Data",
@@ -177,6 +183,12 @@
     "Prefix": "AMSH",
     "Name": "AWS App Mesh",
     "Url": "https://aws.amazon.com/app-mesh/",
+    "Note": ""
+  },
+  "appmonetization": {
+    "Prefix": "APPM",
+    "Name": "AWS App Monetization",
+    "Url": "https://aws.amazon.com/app-monetization/",
     "Note": ""
   },
   "apprunner": {
@@ -248,6 +260,12 @@
   "backup": {
     "Prefix": "BAK",
     "Name": "AWS Backup",
+    "Url": "https://aws.amazon.com/backup/",
+    "Note": ""
+  },
+  "backup-external": {
+    "Prefix": "BAKX",
+    "Name": "AWS Backup External",
     "Url": "https://aws.amazon.com/backup/",
     "Note": ""
   },
@@ -441,6 +459,12 @@
     "Prefix": "CDIR",
     "Name": "Amazon Cloud Directory",
     "Url": "https://aws.amazon.com/cloud-directory/",
+    "Note": ""
+  },
+  "cloudextensions": {
+    "Prefix": "CEXT",
+    "Name": "AWS Systems Manager Cloud Extensions",
+    "Url": "https://aws.amazon.com/systems-manager/cloudextensions/",
     "Note": ""
   },
   "cloudformation": {
@@ -699,6 +723,18 @@
     "Prefix": "COH",
     "Name": "AWS Cost Optimization Hub",
     "Url": "https://aws.amazon.com/aws-cost-management/cost-optimization-hub/",
+    "Note": ""
+  },
+  "credentialbroker": {
+    "Prefix": "IAMCR",
+    "Name": "AWS IAM CredentialBroker",
+    "Url": "https://aws.amazon.com/iam/credential-broker/",
+    "Note": ""
+  },
+  "credentialbroker-control": {
+    "Prefix": "IAMCB",
+    "Name": "AWS IAM CredentialBroker Control",
+    "Url": "https://aws.amazon.com/iam/credential-broker/",
     "Note": ""
   },
   "cur": {

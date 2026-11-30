@@ -33,7 +33,7 @@ RUN apt-get update \
     && apt-get autoclean && apt-get clean
 
 # Install AWSPowerShell.NetCore module
-RUN pwsh -c "Install-Module AWSPowerShell.NetCore -Force"
+RUN pwsh -c "Install-Module AWSPowerShell.NetCore -Force -Verbose -ErrorAction Stop"
 
 # Added customized groff command
 COPY ./generator/groff /usr/local/bin/groff

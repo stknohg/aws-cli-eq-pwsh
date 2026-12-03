@@ -1,6 +1,6 @@
 ---
 title: xray
-date: 2026-11-30
+date: 2026-12-03
 description: aws xray (AWS X-Ray) command/cmdlet list.
 ---
 

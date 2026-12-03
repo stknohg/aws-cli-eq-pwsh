@@ -1,6 +1,6 @@
 ---
 title: lambda-core
-date: 2026-11-30
+date: 2026-12-03
 description: aws lambda-core (AWS Lambda Core SDK) command/cmdlet list.
 ---
 

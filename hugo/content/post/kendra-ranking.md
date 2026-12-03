@@ -1,6 +1,6 @@
 ---
 title: kendra-ranking
-date: 2026-11-30
+date: 2026-12-03
 description: aws kendra-ranking (Amazon Kendra Intelligent Ranking) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: iotfleetwise
-date: 2026-11-30
+date: 2026-12-03
 description: aws iotfleetwise (AWS IoT FleetWise) command/cmdlet list.
 ---
 

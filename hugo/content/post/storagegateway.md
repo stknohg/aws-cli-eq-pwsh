@@ -1,6 +1,6 @@
 ---
 title: storagegateway
-date: 2026-11-30
+date: 2026-12-03
 description: aws storagegateway (AWS Storage Gateway) command/cmdlet list.
 ---
 

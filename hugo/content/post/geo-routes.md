@@ -1,6 +1,6 @@
 ---
 title: geo-routes
-date: 2026-11-30
+date: 2026-12-03
 description: aws geo-routes (Amazon Location Service Routes V2) command/cmdlet list.
 ---
 

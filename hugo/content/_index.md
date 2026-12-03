@@ -1,6 +1,6 @@
 ---
 title: AWS CLI -eq PowerShell
-date: 2026-11-30
+date: 2026-12-03
 description: This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 ---
 
@@ -8,8 +8,8 @@ This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 
 ### Version
 
-* [AWS CLI](https://aws.amazon.com/cli/): 2.42.7 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
-* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.348 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
+* [AWS CLI](https://aws.amazon.com/cli/): 2.43.2 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
+* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.351 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
 
 ### Contents
 
@@ -35,6 +35,8 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon Managed Service for Prometheus](https://aws.amazon.com/prometheus/)|[amp]({{%relref "post/amp.md" %}})|PROM||
 |[AWS Amplify](https://aws.amazon.com/amplify/)|[amplify]({{%relref "post/amplify.md" %}})|AMP||
 |[AWS Amplify Backend](https://aws.amazon.com/amplify/)|[amplifybackend]({{%relref "post/amplifybackend.md" %}})|AMPB||
+|[AWS Amplify Gen3](https://aws.amazon.com/amplify/)|[amplifygen3]({{%relref "post/amplifygen3.md" %}})||High-level commands.|
+|[AWS Amplify Gen3](https://aws.amazon.com/amplify/)|[amplifygen3-api]({{%relref "post/amplifygen3-api.md" %}})|AMPG3||
 |[AWS Amplify UI Builder](https://aws.amazon.com/amplify/)|[amplifyuibuilder]({{%relref "post/amplifyuibuilder.md" %}})|AMPUI||
 |[Amazon API Gateway](https://aws.amazon.com/api-gateway/)|[apigateway]({{%relref "post/apigateway.md" %}})|AG||
 |[Amazon API Gateway Management](https://aws.amazon.com/api-gateway/)|[apigatewaymanagementapi]({{%relref "post/apigatewaymanagementapi.md" %}})|AGM||
@@ -58,6 +60,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon Route 53 Application Recovery Controller](https://aws.amazon.com/route53/application-recovery-controller/)|[arc-region-switch]({{%relref "post/arc-region-switch.md" %}})|ARC|Region switch|
 |[Amazon Route 53 Application Recovery Controller](https://aws.amazon.com/route53/application-recovery-controller/)|[arc-zonal-shift]({{%relref "post/arc-zonal-shift.md" %}})|AZS|Zonal shift|
 |[AWS Artifact](https://aws.amazon.com/artifact/)|[artifact]({{%relref "post/artifact.md" %}})|ART||
+|[AWS Assurance](https://aws.amazon.com/assurance/)|[assurance]({{%relref "post/assurance.md" %}})|ASUR||
 |[Amazon Athena](https://aws.amazon.com/athena/)|[athena]({{%relref "post/athena.md" %}})|ATH||
 |[AWS Audit Manager](https://aws.amazon.com/audit-manager/)|[auditmanager]({{%relref "post/auditmanager.md" %}})|AUDM||
 |[AWS Auto Scaling](https://aws.amazon.com/autoscaling/)|[autoscaling]({{%relref "post/autoscaling.md" %}})|AS||
@@ -137,6 +140,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon Connect Health](https://aws.amazon.com/health/connect-health/)|[connecthealth]({{%relref "post/connecthealth.md" %}})|CNH||
 |[Amazon Connect Participant Service](https://aws.amazon.com/connect/)|[connectparticipant]({{%relref "post/connectparticipant.md" %}})|CONNP||
 |[Amazon Connect Scheduling](https://aws.amazon.com/connect/)|[connectscheduling]({{%relref "post/connectscheduling.md" %}})|CNSCH||
+|[AWS Context](https://aws.amazon.com/data/context/)|[context]({{%relref "post/context.md" %}})|CTX||
 |[AWS Continuum](https://aws.amazon.com/continuum/)|[continuum]({{%relref "post/continuum.md" %}})|CONT||
 |[AWS Control Catalog](https://aws.amazon.com/controltower/)|[controlcatalog]({{%relref "post/controlcatalog.md" %}})|CLCAT||
 |[AWS Control Tower](https://aws.amazon.com/controltower/)|[controltower]({{%relref "post/controltower.md" %}})|ACT||

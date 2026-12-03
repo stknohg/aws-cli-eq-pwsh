@@ -1,6 +1,6 @@
 ---
 title: route53domains
-date: 2026-11-30
+date: 2026-12-03
 description: aws route53domains (Amazon Route 53 Domains) command/cmdlet list.
 ---
 

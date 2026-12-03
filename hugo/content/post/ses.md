@@ -1,6 +1,6 @@
 ---
 title: ses
-date: 2026-11-30
+date: 2026-12-03
 description: aws ses (Amazon Simple Email Service) command/cmdlet list.
 ---
 

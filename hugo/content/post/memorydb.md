@@ -1,6 +1,6 @@
 ---
 title: memorydb
-date: 2026-11-30
+date: 2026-12-03
 description: aws memorydb (Amazon MemoryDB) command/cmdlet list.
 ---
 

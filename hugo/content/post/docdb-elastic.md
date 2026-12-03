@@ -1,6 +1,6 @@
 ---
 title: docdb-elastic
-date: 2026-11-30
+date: 2026-12-03
 description: aws docdb-elastic (Amazon DocumentDB Elastic Clusters) command/cmdlet list.
 ---
 

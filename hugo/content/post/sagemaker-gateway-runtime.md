@@ -1,6 +1,6 @@
 ---
 title: sagemaker-gateway-runtime
-date: 2026-11-30
+date: 2026-12-03
 description: aws sagemaker-gateway-runtime (Amazon SageMaker Gateway Runtime) command/cmdlet list.
 ---
 

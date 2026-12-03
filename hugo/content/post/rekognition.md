@@ -1,6 +1,6 @@
 ---
 title: rekognition
-date: 2026-11-30
+date: 2026-12-03
 description: aws rekognition (Amazon Rekognition) command/cmdlet list.
 ---
 

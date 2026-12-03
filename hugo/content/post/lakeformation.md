@@ -1,6 +1,6 @@
 ---
 title: lakeformation
-date: 2026-11-30
+date: 2026-12-03
 description: aws lakeformation (AWS Lake Formation) command/cmdlet list.
 ---
 
@@ -14,6 +14,7 @@ description: aws lakeformation (AWS Lake Formation) command/cmdlet list.
 |AWS CLI|PowerShell Cmdlet|
 |----|----|
 |[aws lakeformation add-lf-tags-to-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lakeformation/add-lf-tags-to-resource.html)|[Add-LKFLFTagsToResource](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LKFLFTagsToResource.html)|
+|[aws lakeformation analyze-access](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lakeformation/analyze-access.html)|[Invoke-LKFAccessAnalysis](https://docs.aws.amazon.com/powershell/latest/reference/items/Invoke-LKFAccessAnalysis.html)|
 |[aws lakeformation assume-decorated-role-with-saml](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lakeformation/assume-decorated-role-with-saml.html)||
 |[aws lakeformation attach-rls-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lakeformation/attach-rls-policy.html)|[Mount-LKFRLSPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Mount-LKFRLSPolicy.html)|
 |[aws lakeformation batch-grant-permissions](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lakeformation/batch-grant-permissions.html)|[Grant-LKFPermissionBatch](https://docs.aws.amazon.com/powershell/latest/reference/items/Grant-LKFPermissionBatch.html)|

@@ -1,6 +1,6 @@
 ---
 title: proton
-date: 2026-11-30
+date: 2026-12-03
 description: aws proton (AWS Proton) command/cmdlet list.
 ---
 

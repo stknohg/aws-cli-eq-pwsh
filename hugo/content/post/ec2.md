@@ -1,6 +1,6 @@
 ---
 title: ec2
-date: 2026-11-30
+date: 2026-12-03
 description: aws ec2 (Amazon EC2) command/cmdlet list.
 ---
 
@@ -609,6 +609,7 @@ description: aws ec2 (Amazon EC2) command/cmdlet list.
 |[aws ec2 export-image](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/export-image.html)|[Export-EC2Image](https://docs.aws.amazon.com/powershell/latest/reference/items/Export-EC2Image.html)|
 |[aws ec2 export-transit-gateway-routes](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/export-transit-gateway-routes.html)|[Export-EC2TransitGatewayRoute](https://docs.aws.amazon.com/powershell/latest/reference/items/Export-EC2TransitGatewayRoute.html)|
 |[aws ec2 export-verified-access-instance-client-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/export-verified-access-instance-client-configuration.html)|[Export-EC2VerifiedAccessInstanceClientConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Export-EC2VerifiedAccessInstanceClientConfiguration.html)|
+|[aws ec2 failover-volumes](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/failover-volumes.html)|[Switch-EC2Volume](https://docs.aws.amazon.com/powershell/latest/reference/items/Switch-EC2Volume.html)|
 |[aws ec2 get-active-vpn-tunnel-status](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/get-active-vpn-tunnel-status.html)|[Get-EC2ActiveVpnTunnelStatus](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2ActiveVpnTunnelStatus.html)|
 |[aws ec2 get-allowed-images-settings](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/get-allowed-images-settings.html)|[Get-EC2AllowedImagesSetting](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2AllowedImagesSetting.html)|
 |[aws ec2 get-associated-enclave-certificate-iam-roles](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/get-associated-enclave-certificate-iam-roles.html)|[Get-EC2AssociatedEnclaveCertificateIamRole](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-EC2AssociatedEnclaveCertificateIamRole.html)|

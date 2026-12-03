@@ -1,6 +1,6 @@
 ---
 title: ssm-contacts
-date: 2026-11-30
+date: 2026-12-03
 description: aws ssm-contacts (AWS Systems Manager Contacts) command/cmdlet list.
 ---
 

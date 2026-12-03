@@ -1,6 +1,6 @@
 ---
 title: servicecatalog
-date: 2026-11-30
+date: 2026-12-03
 description: aws servicecatalog (AWS Service Catalog) command/cmdlet list.
 ---
 

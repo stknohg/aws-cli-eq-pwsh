@@ -1,6 +1,6 @@
 ---
 title: workspaces-web
-date: 2026-11-30
+date: 2026-12-03
 description: aws workspaces-web (Amazon WorkSpaces Secure Browser) command/cmdlet list.
 ---
 

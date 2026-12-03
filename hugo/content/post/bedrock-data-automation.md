@@ -1,6 +1,6 @@
 ---
 title: bedrock-data-automation
-date: 2026-11-30
+date: 2026-12-03
 description: aws bedrock-data-automation (Amazon Bedrock Data Automation) command/cmdlet list.
 ---
 

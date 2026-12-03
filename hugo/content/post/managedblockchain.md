@@ -1,6 +1,6 @@
 ---
 title: managedblockchain
-date: 2026-11-30
+date: 2026-12-03
 description: aws managedblockchain (Amazon Managed Blockchain) command/cmdlet list.
 ---
 

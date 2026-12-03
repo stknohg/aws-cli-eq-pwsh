@@ -1,6 +1,6 @@
 ---
 title: agent-registry-control
-date: 2026-11-30
+date: 2026-12-03
 description: aws agent-registry-control (AWS Agent Registry Control Plane) command/cmdlet list.
 ---
 
@@ -29,8 +29,10 @@ description: aws agent-registry-control (AWS Agent Registry Control Plane) comma
 |[aws agent-registry-control list-registries](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/list-registries.html)|[Get-AGRCRegistryList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-AGRCRegistryList.html)|
 |[aws agent-registry-control list-registry-records](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/list-registry-records.html)|[Get-AGRCRegistryRecordList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-AGRCRegistryRecordList.html)|
 |[aws agent-registry-control list-tags-for-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/list-tags-for-resource.html)|[Get-AGRCResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-AGRCResourceTag.html)|
+|[aws agent-registry-control quarantine-registered-workload](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/quarantine-registered-workload.html)|[Invoke-AGRCQuarantineRegisteredWorkload](https://docs.aws.amazon.com/powershell/latest/reference/items/Invoke-AGRCQuarantineRegisteredWorkload.html)|
 |[aws agent-registry-control submit-registry-record-for-approval](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/submit-registry-record-for-approval.html)|[Submit-AGRCRegistryRecordForApproval](https://docs.aws.amazon.com/powershell/latest/reference/items/Submit-AGRCRegistryRecordForApproval.html)|
 |[aws agent-registry-control tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/tag-resource.html)|[Add-AGRCResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-AGRCResourceTag.html)|
+|[aws agent-registry-control unquarantine-registered-workload](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/unquarantine-registered-workload.html)|[Invoke-AGRCUnquarantineRegisteredWorkload](https://docs.aws.amazon.com/powershell/latest/reference/items/Invoke-AGRCUnquarantineRegisteredWorkload.html)|
 |[aws agent-registry-control untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/untag-resource.html)|[Remove-AGRCResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-AGRCResourceTag.html)|
 |[aws agent-registry-control update-publisher-association-approval-status](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/update-publisher-association-approval-status.html)|[Update-AGRCPublisherAssociationApprovalStatus](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-AGRCPublisherAssociationApprovalStatus.html)|
 |[aws agent-registry-control update-registry](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/agent-registry-control/update-registry.html)|[Update-AGRCRegistry](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-AGRCRegistry.html)|

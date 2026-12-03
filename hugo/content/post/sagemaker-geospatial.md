@@ -1,6 +1,6 @@
 ---
 title: sagemaker-geospatial
-date: 2026-11-30
+date: 2026-12-03
 description: aws sagemaker-geospatial (Geospatial ML with Amazon SageMaker) command/cmdlet list.
 ---
 

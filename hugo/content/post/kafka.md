@@ -1,6 +1,6 @@
 ---
 title: kafka
-date: 2026-11-30
+date: 2026-12-03
 description: aws kafka (Amazon Managed Streaming for Kafka) command/cmdlet list.
 ---
 

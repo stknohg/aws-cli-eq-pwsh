@@ -1,6 +1,6 @@
 ---
 title: workmail
-date: 2026-11-30
+date: 2026-12-03
 description: aws workmail (Amazon WorkMail) command/cmdlet list.
 ---
 

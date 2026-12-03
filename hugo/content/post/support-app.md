@@ -1,6 +1,6 @@
 ---
 title: support-app
-date: 2026-11-30
+date: 2026-12-03
 description: aws support-app (AWS Support App in Slack API) command/cmdlet list.
 ---
 

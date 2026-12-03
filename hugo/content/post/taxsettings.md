@@ -1,6 +1,6 @@
 ---
 title: taxsettings
-date: 2026-11-30
+date: 2026-12-03
 description: aws taxsettings (Tax Settings) command/cmdlet list.
 ---
 

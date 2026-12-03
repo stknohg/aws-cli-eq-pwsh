@@ -1,6 +1,6 @@
 ---
 title: kinesis-video-archived-media
-date: 2026-11-30
+date: 2026-12-03
 description: aws kinesis-video-archived-media (Amazon Kinesis) command/cmdlet list.
 ---
 

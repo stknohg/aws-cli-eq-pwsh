@@ -1,6 +1,6 @@
 ---
 title: customer-profiles
-date: 2026-11-30
+date: 2026-12-03
 description: aws customer-profiles (Amazon Connect Customer Profiles) command/cmdlet list.
 ---
 

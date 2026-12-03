@@ -1,6 +1,6 @@
 ---
 title: wellarchitected
-date: 2026-11-30
+date: 2026-12-03
 description: aws wellarchitected (AWS Well-Architected Tool) command/cmdlet list.
 ---
 

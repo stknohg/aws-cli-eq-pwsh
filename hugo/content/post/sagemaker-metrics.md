@@ -1,6 +1,6 @@
 ---
 title: sagemaker-metrics
-date: 2026-11-30
+date: 2026-12-03
 description: aws sagemaker-metrics (Amazon SageMaker Metrics Service) command/cmdlet list.
 ---
 

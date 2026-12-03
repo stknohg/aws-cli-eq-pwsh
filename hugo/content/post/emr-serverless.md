@@ -1,6 +1,6 @@
 ---
 title: emr-serverless
-date: 2026-11-30
+date: 2026-12-03
 description: aws emr-serverless (Amazon EMR Serverless) command/cmdlet list.
 ---
 

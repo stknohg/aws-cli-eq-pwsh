@@ -1,6 +1,6 @@
 ---
 title: machinelearning
-date: 2026-11-30
+date: 2026-12-03
 description: aws machinelearning (Amazon Machine Learning) command/cmdlet list.
 ---
 

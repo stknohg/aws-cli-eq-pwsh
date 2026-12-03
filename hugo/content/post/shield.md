@@ -1,6 +1,6 @@
 ---
 title: shield
-date: 2026-11-30
+date: 2026-12-03
 description: aws shield (AWS Shield) command/cmdlet list.
 ---
 

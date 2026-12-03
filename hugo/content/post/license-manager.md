@@ -1,6 +1,6 @@
 ---
 title: license-manager
-date: 2026-11-30
+date: 2026-12-03
 description: aws license-manager (AWS License Manager) command/cmdlet list.
 ---
 

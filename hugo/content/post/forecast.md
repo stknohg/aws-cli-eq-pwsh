@@ -1,6 +1,6 @@
 ---
 title: forecast
-date: 2026-11-30
+date: 2026-12-03
 description: aws forecast (Amazon Forecast) command/cmdlet list.
 ---
 

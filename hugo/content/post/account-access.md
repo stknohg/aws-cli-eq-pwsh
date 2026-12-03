@@ -1,6 +1,6 @@
 ---
 title: account-access
-date: 2026-11-30
+date: 2026-12-03
 description: aws account-access (AWS IAM Account access manager) command/cmdlet list.
 ---
 

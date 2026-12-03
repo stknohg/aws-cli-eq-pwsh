@@ -1,6 +1,6 @@
 ---
 title: bedrock-agent
-date: 2026-11-30
+date: 2026-12-03
 description: aws bedrock-agent (Agents for Amazon Bedrock) command/cmdlet list.
 ---
 

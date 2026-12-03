@@ -1,6 +1,6 @@
 ---
 title: mailmanager
-date: 2026-11-30
+date: 2026-12-03
 description: aws mailmanager (Amazon SES Mail Manager) command/cmdlet list.
 ---
 

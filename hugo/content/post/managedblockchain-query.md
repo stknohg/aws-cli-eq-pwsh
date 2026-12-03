@@ -1,6 +1,6 @@
 ---
 title: managedblockchain-query
-date: 2026-11-30
+date: 2026-12-03
 description: aws managedblockchain-query (Amazon Managed Blockchain Query) command/cmdlet list.
 ---
 

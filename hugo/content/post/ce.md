@@ -1,6 +1,6 @@
 ---
 title: ce
-date: 2026-11-30
+date: 2026-12-03
 description: aws ce (Cost Explorer) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: budgets
-date: 2026-11-30
+date: 2026-12-03
 description: aws budgets (AWS Budgets) command/cmdlet list.
 ---
 
@@ -28,6 +28,8 @@ description: aws budgets (AWS Budgets) command/cmdlet list.
 |[aws budgets describe-budget-actions-for-budget](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budget-actions-for-budget.html)|[Get-BGTBudgetActionsForBudget](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetActionsForBudget.html)|
 |[aws budgets describe-budget-notifications-for-account](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budget-notifications-for-account.html)|[Get-BGTBudgetNotificationsForAccount](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetNotificationsForAccount.html)|
 |[aws budgets describe-budget-performance-history](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budget-performance-history.html)|[Get-BGTBudgetPerformanceHistory](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetPerformanceHistory.html)|
+|[aws budgets describe-budget-spend](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budget-spend.html)|[Get-BGTBudgetSpendDetail](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetSpendDetail.html)|
+|[aws budgets describe-budget-spend-for-principal](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budget-spend-for-principal.html)|[Get-BGTBudgetSpendForPrincipalDetail](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetSpendForPrincipalDetail.html)|
 |[aws budgets describe-budgets](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-budgets.html)|[Get-BGTBudgetList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTBudgetList.html)|
 |[aws budgets describe-notifications-for-budget](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-notifications-for-budget.html)|[Get-BGTNotificationsForBudget](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTNotificationsForBudget.html)|
 |[aws budgets describe-subscribers-for-notification](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/budgets/describe-subscribers-for-notification.html)|[Get-BGTSubscribersForNotification](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-BGTSubscribersForNotification.html)|

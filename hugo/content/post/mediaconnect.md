@@ -1,6 +1,6 @@
 ---
 title: mediaconnect
-date: 2026-11-30
+date: 2026-12-03
 description: aws mediaconnect (AWS Elemental MediaConnect) command/cmdlet list.
 ---
 

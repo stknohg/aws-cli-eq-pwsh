@@ -1,6 +1,6 @@
 ---
 title: pca-connector-ad
-date: 2026-11-30
+date: 2026-12-03
 description: aws pca-connector-ad (AWS Private CA Connector for Active Directory) command/cmdlet list.
 ---
 

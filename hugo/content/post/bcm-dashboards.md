@@ -1,6 +1,6 @@
 ---
 title: bcm-dashboards
-date: 2026-11-30
+date: 2026-12-03
 description: aws bcm-dashboards (AWS Billing and Cost Management Dashboards) command/cmdlet list.
 ---
 

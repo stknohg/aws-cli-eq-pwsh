@@ -1,6 +1,6 @@
 ---
 title: transcribe
-date: 2026-11-30
+date: 2026-12-03
 description: aws transcribe (Amazon Transcribe) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: cloudwatch
-date: 2026-11-30
+date: 2026-12-03
 description: aws cloudwatch (Amazon CloudWatch) command/cmdlet list.
 ---
 

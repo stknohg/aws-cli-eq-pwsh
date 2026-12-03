@@ -1,6 +1,6 @@
 ---
 title: athena
-date: 2026-11-30
+date: 2026-12-03
 description: aws athena (Amazon Athena) command/cmdlet list.
 ---
 
@@ -44,6 +44,7 @@ description: aws athena (Amazon Athena) command/cmdlet list.
 |[aws athena get-notebook-metadata](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-notebook-metadata.html)|[Get-ATHNotebookMetadata](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHNotebookMetadata.html)|
 |[aws athena get-prepared-statement](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-prepared-statement.html)|[Get-ATHPreparedStatement](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHPreparedStatement.html)|
 |[aws athena get-query-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-query-execution.html)|[Get-ATHQueryExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHQueryExecution.html)|
+|[aws athena get-query-result-stream](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-query-result-stream.html)|[Get-ATHQueryResultStream](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHQueryResultStream.html)|
 |[aws athena get-query-results](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-query-results.html)|[Get-ATHQueryResult](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHQueryResult.html)|
 |[aws athena get-query-runtime-statistics](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-query-runtime-statistics.html)|[Get-ATHQueryRuntimeStatistic](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHQueryRuntimeStatistic.html)|
 |[aws athena get-resource-dashboard](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/athena/get-resource-dashboard.html)|[Get-ATHResourceDashboard](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-ATHResourceDashboard.html)|

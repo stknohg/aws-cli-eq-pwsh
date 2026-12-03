@@ -1,6 +1,6 @@
 ---
 title: appconfigcloudextension
-date: 2026-11-30
+date: 2026-12-03
 description: aws appconfigcloudextension (AWS AppConfig Cloud Extension) command/cmdlet list.
 ---
 

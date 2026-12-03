@@ -89,6 +89,18 @@
     "Url": "https://aws.amazon.com/amplify/",
     "Note": ""
   },
+  "amplifygen3": {
+    "Prefix": "",
+    "Name": "AWS Amplify Gen3",
+    "Url": "https://aws.amazon.com/amplify/",
+    "Note": "High-level commands."
+  },
+  "amplifygen3-api": {
+    "Prefix": "AMPG3",
+    "Name": "AWS Amplify Gen3",
+    "Url": "https://aws.amazon.com/amplify/",
+    "Note": ""
+  },
   "amplifyuibuilder": {
     "Prefix": "AMPUI",
     "Name": "AWS Amplify UI Builder",
@@ -225,6 +237,12 @@
     "Prefix": "ART",
     "Name": "AWS Artifact",
     "Url": "https://aws.amazon.com/artifact/",
+    "Note": ""
+  },
+  "assurance": {
+    "Prefix": "ASUR",
+    "Name": "AWS Assurance",
+    "Url": "https://aws.amazon.com/assurance/",
     "Note": ""
   },
   "athena": {
@@ -699,6 +717,12 @@
     "Prefix": "CNSCH",
     "Name": "Amazon Connect Scheduling",
     "Url": "https://aws.amazon.com/connect/",
+    "Note": ""
+  },
+  "context": {
+    "Prefix": "CTX",
+    "Name": "AWS Context",
+    "Url": "https://aws.amazon.com/data/context/",
     "Note": ""
   },
   "continuum": {

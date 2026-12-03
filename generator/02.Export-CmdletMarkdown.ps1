@@ -17,6 +17,7 @@ $g_SubCommandAlias = @{
     'apigateway'                   = 'ag'; # API Gateway v1
     'apigatewaymanagementapi'      = 'agm';
     'apigatewayv2'                 = 'ag2';
+    'amplifygen3api'               = 'amplifygen3' # Amplify Gen3
     'autoscaling'                  = 'as';
     'autoscalingplans'             = 'asp';
     'cloudhsm'                     = 'hsm';  # Cloud HSM v1

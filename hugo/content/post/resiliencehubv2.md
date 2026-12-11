@@ -1,6 +1,6 @@
 ---
 title: resiliencehubv2
-date: 2026-12-03
+date: 2026-12-11
 description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 ---
 
@@ -36,6 +36,8 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 get-dependency-insights](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-dependency-insights.html)|[Get-RH2DependencyInsight](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2DependencyInsight.html)|
 |[aws resiliencehubv2 get-failure-mode-finding](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-failure-mode-finding.html)|[Get-RH2FailureModeFinding](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2FailureModeFinding.html)|
 |[aws resiliencehubv2 get-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-policy.html)|[Get-RH2Policy](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2Policy.html)|
+|[aws resiliencehubv2 get-resilience-score](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-resilience-score.html)|[Get-RH2ResilienceScore](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ResilienceScore.html)|
+|[aws resiliencehubv2 get-scoring-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-scoring-configuration.html)|[Get-RH2ScoringConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ScoringConfiguration.html)|
 |[aws resiliencehubv2 get-service](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-service.html)|[Get-RH2Service](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2Service.html)|
 |[aws resiliencehubv2 get-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-system.html)|[Get-RH2System](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2System.html)|
 |[aws resiliencehubv2 get-test](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-test.html)|[Get-RH2Test](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2Test.html)|
@@ -56,6 +58,7 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 list-resources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-resources.html)|[Get-RH2ResourceList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ResourceList.html)|
 |[aws resiliencehubv2 list-service-events](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-service-events.html)|[Get-RH2ServiceEventList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ServiceEventList.html)|
 |[aws resiliencehubv2 list-service-functions](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-service-functions.html)|[Get-RH2ServiceFunctionList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ServiceFunctionList.html)|
+|[aws resiliencehubv2 list-service-score-events](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-service-score-events.html)|[Get-RH2ServiceScoreEventList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ServiceScoreEventList.html)|
 |[aws resiliencehubv2 list-service-topology-edges](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-service-topology-edges.html)|[Get-RH2ServiceTopologyEdgeList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ServiceTopologyEdgeList.html)|
 |[aws resiliencehubv2 list-services](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-services.html)|[Get-RH2ServiceList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2ServiceList.html)|
 |[aws resiliencehubv2 list-system-events](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-system-events.html)|[Get-RH2SystemEventList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2SystemEventList.html)|
@@ -70,6 +73,7 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 list-test-templates](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-templates.html)|[Get-RH2TestTemplateList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestTemplateList.html)|
 |[aws resiliencehubv2 list-tests](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-tests.html)|[Get-RH2TestList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestList.html)|
 |[aws resiliencehubv2 list-user-journeys](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-user-journeys.html)|[Get-RH2UserJourneyList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2UserJourneyList.html)|
+|[aws resiliencehubv2 put-scoring-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/put-scoring-configuration.html)|[Write-RH2ScoringConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-RH2ScoringConfiguration.html)|
 |[aws resiliencehubv2 put-test-sources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/put-test-sources.html)|[Write-RH2TestSource](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-RH2TestSource.html)|
 |[aws resiliencehubv2 start-dependency-insights](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/start-dependency-insights.html)|[Start-RH2DependencyInsight](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-RH2DependencyInsight.html)|
 |[aws resiliencehubv2 start-failure-mode-assessment](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/start-failure-mode-assessment.html)|[Start-RH2FailureModeAssessment](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-RH2FailureModeAssessment.html)|

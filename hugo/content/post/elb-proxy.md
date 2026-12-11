@@ -1,6 +1,6 @@
 ---
 title: elb-proxy
-date: 2026-12-03
+date: 2026-12-11
 description: aws elb-proxy (Elastic Load Balancing for Envoy) command/cmdlet list.
 ---
 

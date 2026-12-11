@@ -1,6 +1,6 @@
 ---
 title: payments
-date: 2026-12-03
+date: 2026-12-11
 description: aws payments (AWS Payments) command/cmdlet list.
 ---
 

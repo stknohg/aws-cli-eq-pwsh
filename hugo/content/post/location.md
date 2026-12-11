@@ -1,6 +1,6 @@
 ---
 title: location
-date: 2026-12-03
+date: 2026-12-11
 description: aws location (Amazon Location) command/cmdlet list.
 ---
 

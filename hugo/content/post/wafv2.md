@@ -1,6 +1,6 @@
 ---
 title: wafv2
-date: 2026-12-03
+date: 2026-12-11
 description: aws wafv2 (AWS WAF V2) command/cmdlet list.
 ---
 

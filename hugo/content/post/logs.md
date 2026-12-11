@@ -1,6 +1,6 @@
 ---
 title: logs
-date: 2026-12-03
+date: 2026-12-11
 description: aws logs (Amazon CloudWatch Logs) command/cmdlet list.
 ---
 

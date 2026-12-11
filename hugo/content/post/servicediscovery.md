@@ -1,6 +1,6 @@
 ---
 title: servicediscovery
-date: 2026-12-03
+date: 2026-12-11
 description: aws servicediscovery (Amazon Route 53 Auto Naming) command/cmdlet list.
 ---
 

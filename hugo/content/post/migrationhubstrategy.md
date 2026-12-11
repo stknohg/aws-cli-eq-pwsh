@@ -1,6 +1,6 @@
 ---
 title: migrationhubstrategy
-date: 2026-12-03
+date: 2026-12-11
 description: aws migrationhubstrategy (AWS Migration Hub Strategy Recommendations) command/cmdlet list.
 ---
 

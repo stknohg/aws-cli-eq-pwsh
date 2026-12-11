@@ -1,6 +1,6 @@
 ---
 title: mturk
-date: 2026-12-03
+date: 2026-12-11
 description: aws mturk (Amazon Mechanical Turk) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: chime-sdk-meetings
-date: 2026-12-03
+date: 2026-12-11
 description: aws chime-sdk-meetings (Amazon Chime) command/cmdlet list.
 ---
 

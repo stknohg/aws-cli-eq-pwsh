@@ -1,6 +1,6 @@
 ---
 title: signer-data
-date: 2026-12-03
+date: 2026-12-11
 description: aws signer-data (AWS Signer Data Plane) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: lexv2-models
-date: 2026-12-03
+date: 2026-12-11
 description: aws lexv2-models (Amazon Lex) command/cmdlet list.
 ---
 

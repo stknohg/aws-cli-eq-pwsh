@@ -1,6 +1,6 @@
 ---
 title: s3control
-date: 2026-12-03
+date: 2026-12-11
 description: aws s3control (Amazon S3) command/cmdlet list.
 ---
 

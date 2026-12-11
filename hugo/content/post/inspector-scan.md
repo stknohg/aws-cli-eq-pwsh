@@ -1,6 +1,6 @@
 ---
 title: inspector-scan
-date: 2026-12-03
+date: 2026-12-11
 description: aws inspector-scan (Amazon Inspector Scan) command/cmdlet list.
 ---
 

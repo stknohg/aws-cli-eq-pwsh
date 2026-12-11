@@ -1,6 +1,6 @@
 ---
 title: sqs
-date: 2026-12-03
+date: 2026-12-11
 description: aws sqs (Amazon Simple Queue Service) command/cmdlet list.
 ---
 

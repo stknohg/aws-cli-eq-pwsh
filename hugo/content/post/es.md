@@ -1,6 +1,6 @@
 ---
 title: es
-date: 2026-12-03
+date: 2026-12-11
 description: aws es (Amazon Elasticsearch Service) command/cmdlet list.
 ---
 

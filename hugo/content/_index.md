@@ -1,6 +1,6 @@
 ---
 title: AWS CLI -eq PowerShell
-date: 2026-12-03
+date: 2026-12-11
 description: This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 ---
 
@@ -8,8 +8,8 @@ This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 
 ### Version
 
-* [AWS CLI](https://aws.amazon.com/cli/): 2.43.2 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
-* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.351 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
+* [AWS CLI](https://aws.amazon.com/cli/): 2.43.7 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
+* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.356 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
 
 ### Contents
 
@@ -339,6 +339,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[Amazon OpenSearch Ingestion](https://aws.amazon.com/opensearch-service/features/integration/)|[osis]({{%relref "post/osis.md" %}})|OSIS||
 |[AWS Outposts](https://aws.amazon.com/outposts/)|[outposts]({{%relref "post/outposts.md" %}})|OUTP||
 |[AWS Partner Central Account Service](https://partnercentral.awspartner.com/)|[partnercentral-account]({{%relref "post/partnercentral-account.md" %}})|PCAA||
+|[AWS Partner Central Analytics Service](https://partnercentral.awspartner.com/)|[partnercentral-analytics]({{%relref "post/partnercentral-analytics.md" %}})|PCAN||
 |[AWS Partner Central Benefits Service](https://partnercentral.awspartner.com/)|[partnercentral-benefits]({{%relref "post/partnercentral-benefits.md" %}})|PCB||
 |[AWS Partner Central Channel Service](https://partnercentral.awspartner.com/)|[partnercentral-channel]({{%relref "post/partnercentral-channel.md" %}})|PCC||
 |[AWS Partner Central Marketing API](https://partnercentral.awspartner.com/)|[partnercentral-marketing]({{%relref "post/partnercentral-marketing.md" %}})|PCMG||
@@ -446,6 +447,7 @@ This site is created by automatic generation. For that reason, some content may 
 |[AWS Single Sign-On](https://aws.amazon.com/single-sign-on/)|[sso]({{%relref "post/sso.md" %}})|SSO||
 |[AWS Single Sign-On](https://aws.amazon.com/single-sign-on/)|[sso-admin]({{%relref "post/sso-admin.md" %}})|SSOADMN||
 |[AWS Single Sign-On OIDC](https://aws.amazon.com/single-sign-on/)|[sso-oidc]({{%relref "post/sso-oidc.md" %}})|SSOOIDC||
+|[AWS Startups](https://aws.amazon.com/startups/)|[startups]({{%relref "post/startups.md" %}})|STUP||
 |[AWS Step Functions](https://aws.amazon.com/step-functions/)|[stepfunctions]({{%relref "post/stepfunctions.md" %}})|SFN||
 |[AWS Storage Gateway](https://aws.amazon.com/storagegateway/)|[storagegateway]({{%relref "post/storagegateway.md" %}})|SG||
 |[AWS Security Token Service](https://aws.amazon.com/iam/)|[sts]({{%relref "post/sts.md" %}})|STS||

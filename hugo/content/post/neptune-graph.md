@@ -1,6 +1,6 @@
 ---
 title: neptune-graph
-date: 2026-12-03
+date: 2026-12-11
 description: aws neptune-graph (Amazon Neptune Analytics) command/cmdlet list.
 ---
 

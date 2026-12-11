@@ -1,6 +1,6 @@
 ---
 title: ivschat
-date: 2026-12-03
+date: 2026-12-11
 description: aws ivschat (Amazon Interactive Video Service) command/cmdlet list.
 ---
 

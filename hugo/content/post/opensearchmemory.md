@@ -1,6 +1,6 @@
 ---
 title: opensearchmemory
-date: 2026-12-03
+date: 2026-12-11
 description: aws opensearchmemory (Amazon OpenSearch Memory) command/cmdlet list.
 ---
 

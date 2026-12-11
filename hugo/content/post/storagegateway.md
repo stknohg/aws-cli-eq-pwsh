@@ -1,6 +1,6 @@
 ---
 title: storagegateway
-date: 2026-12-03
+date: 2026-12-11
 description: aws storagegateway (AWS Storage Gateway) command/cmdlet list.
 ---
 
@@ -105,6 +105,7 @@ description: aws storagegateway (AWS Storage Gateway) command/cmdlet list.
 |[aws storagegateway update-nfs-file-share](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-nfs-file-share.html)|[Update-SGNFSFileShare](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGNFSFileShare.html)|
 |[aws storagegateway update-smb-file-share](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-smb-file-share.html)|[Update-SGSMBFileShare](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSMBFileShare.html)|
 |[aws storagegateway update-smb-file-share-visibility](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-smb-file-share-visibility.html)|[Update-SGSMBFileShareVisibility](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSMBFileShareVisibility.html)|
+|[aws storagegateway update-smb-ldaps-settings](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-smb-ldaps-settings.html)|[Update-SGSMBLdapsSetting](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSMBLdapsSetting.html)|
 |[aws storagegateway update-smb-local-groups](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-smb-local-groups.html)|[Update-SGSGSMBLocalGroup](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSGSMBLocalGroup.html)|
 |[aws storagegateway update-smb-security-strategy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-smb-security-strategy.html)|[Update-SGSMBSecurityStrategy](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSMBSecurityStrategy.html)|
 |[aws storagegateway update-snapshot-schedule](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/storagegateway/update-snapshot-schedule.html)|[Update-SGSnapshotSchedule](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SGSnapshotSchedule.html)|

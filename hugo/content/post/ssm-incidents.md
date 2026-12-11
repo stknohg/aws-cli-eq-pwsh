@@ -1,6 +1,6 @@
 ---
 title: ssm-incidents
-date: 2026-12-03
+date: 2026-12-11
 description: aws ssm-incidents (AWS Systems Manager Incident Manager) command/cmdlet list.
 ---
 

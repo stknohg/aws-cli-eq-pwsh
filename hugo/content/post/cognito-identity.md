@@ -1,6 +1,6 @@
 ---
 title: cognito-identity
-date: 2026-12-03
+date: 2026-12-11
 description: aws cognito-identity (Amazon Cognito uniquely identifies) command/cmdlet list.
 ---
 

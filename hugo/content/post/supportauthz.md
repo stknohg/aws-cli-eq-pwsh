@@ -1,6 +1,6 @@
 ---
 title: supportauthz
-date: 2026-12-03
+date: 2026-12-11
 description: aws supportauthz (AWS Support authorization API) command/cmdlet list.
 ---
 

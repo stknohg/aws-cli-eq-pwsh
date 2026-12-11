@@ -1,6 +1,6 @@
 ---
 title: credentialbroker-control
-date: 2026-12-03
+date: 2026-12-11
 description: aws credentialbroker-control (AWS IAM CredentialBroker Control) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: payment-cryptography
-date: 2026-12-03
+date: 2026-12-11
 description: aws payment-cryptography (AWS Payment Cryptography Control Plane) command/cmdlet list.
 ---
 

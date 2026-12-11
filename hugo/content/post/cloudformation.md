@@ -1,6 +1,6 @@
 ---
 title: cloudformation
-date: 2026-12-03
+date: 2026-12-11
 description: aws cloudformation (AWS CloudFormation) command/cmdlet list.
 ---
 
@@ -31,6 +31,7 @@ description: aws cloudformation (AWS CloudFormation) command/cmdlet list.
 |[aws cloudformation delete-stack](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/delete-stack.html)|[Remove-CFNStack](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-CFNStack.html)|
 |[aws cloudformation delete-stack-instances](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/delete-stack-instances.html)|[Remove-CFNStackInstance](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-CFNStackInstance.html)|
 |[aws cloudformation delete-stack-set](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/delete-stack-set.html)|[Remove-CFNStackSet](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-CFNStackSet.html)|
+|[aws cloudformation delete-type-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/delete-type-policy.html)|[Remove-CFNTypePolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-CFNTypePolicy.html)|
 |[aws cloudformation deploy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/deploy.html)||
 |[aws cloudformation deregister-type](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/deregister-type.html)|[Unregister-CFNType](https://docs.aws.amazon.com/powershell/latest/reference/items/Unregister-CFNType.html)|
 |[aws cloudformation describe-account-limits](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/describe-account-limits.html)|[Get-CFNAccountLimit](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNAccountLimit.html)|
@@ -66,6 +67,7 @@ description: aws cloudformation (AWS CloudFormation) command/cmdlet list.
 |[aws cloudformation get-stack-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/get-stack-policy.html)|[Get-CFNStackPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNStackPolicy.html)|
 |[aws cloudformation get-template](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/get-template.html)|[Get-CFNTemplate](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNTemplate.html)|
 |[aws cloudformation get-template-summary](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/get-template-summary.html)|[Get-CFNTemplateSummary](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNTemplateSummary.html)|
+|[aws cloudformation get-type-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/get-type-policy.html)|[Get-CFNTypePolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNTypePolicy.html)|
 |[aws cloudformation import-stacks-to-stack-set](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/import-stacks-to-stack-set.html)|[Import-CFNStacksToStackSet](https://docs.aws.amazon.com/powershell/latest/reference/items/Import-CFNStacksToStackSet.html)|
 |[aws cloudformation list-change-sets](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/list-change-sets.html)|[Get-CFNChangeSetList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNChangeSetList.html)|
 |[aws cloudformation list-exports](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/list-exports.html)|[Get-CFNExport](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNExport.html)|
@@ -90,6 +92,7 @@ description: aws cloudformation (AWS CloudFormation) command/cmdlet list.
 |[aws cloudformation list-types](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/list-types.html)|[Get-CFNTypeList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-CFNTypeList.html)|
 |[aws cloudformation package](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/package.html)||
 |[aws cloudformation publish-type](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/publish-type.html)|[Publish-CFNType](https://docs.aws.amazon.com/powershell/latest/reference/items/Publish-CFNType.html)|
+|[aws cloudformation put-type-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/put-type-policy.html)|[Write-CFNTypePolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-CFNTypePolicy.html)|
 |[aws cloudformation record-handler-progress](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/record-handler-progress.html)|[Write-CFNHandlerProgress](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-CFNHandlerProgress.html)|
 |[aws cloudformation register-publisher](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/register-publisher.html)|[Register-CFNPublisher](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-CFNPublisher.html)|
 |[aws cloudformation register-type](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudformation/register-type.html)|[Register-CFNType](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-CFNType.html)|

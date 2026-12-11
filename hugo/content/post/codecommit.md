@@ -1,6 +1,6 @@
 ---
 title: codecommit
-date: 2026-12-03
+date: 2026-12-11
 description: aws codecommit (AWS CodeCommit) command/cmdlet list.
 ---
 

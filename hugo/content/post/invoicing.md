@@ -1,6 +1,6 @@
 ---
 title: invoicing
-date: 2026-12-03
+date: 2026-12-11
 description: aws invoicing (AWS Invoice Configuration) command/cmdlet list.
 ---
 
@@ -18,6 +18,7 @@ description: aws invoicing (AWS Invoice Configuration) command/cmdlet list.
 |[aws invoicing create-procurement-portal-preference](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/create-procurement-portal-preference.html)|[New-INVProcurementPortalPreference](https://docs.aws.amazon.com/powershell/latest/reference/items/New-INVProcurementPortalPreference.html)|
 |[aws invoicing delete-invoice-unit](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/delete-invoice-unit.html)|[Remove-INVInvoiceUnit](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-INVInvoiceUnit.html)|
 |[aws invoicing delete-procurement-portal-preference](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/delete-procurement-portal-preference.html)|[Remove-INVProcurementPortalPreference](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-INVProcurementPortalPreference.html)|
+|[aws invoicing get-einvoice-document](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/get-einvoice-document.html)|[Get-INVEinvoiceDocument](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-INVEinvoiceDocument.html)|
 |[aws invoicing get-invoice-pdf](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/get-invoice-pdf.html)|[Get-INVInvoicePDF](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-INVInvoicePDF.html)|
 |[aws invoicing get-invoice-unit](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/get-invoice-unit.html)|[Get-INVInvoiceUnit](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-INVInvoiceUnit.html)|
 |[aws invoicing get-procurement-portal-preference](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/invoicing/get-procurement-portal-preference.html)|[Get-INVProcurementPortalPreference](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-INVProcurementPortalPreference.html)|

@@ -1,6 +1,6 @@
 ---
 title: cloudtrail
-date: 2026-12-03
+date: 2026-12-11
 description: aws cloudtrail (AWS CloudTrail) command/cmdlet list.
 ---
 

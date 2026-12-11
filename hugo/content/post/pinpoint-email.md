@@ -1,6 +1,6 @@
 ---
 title: pinpoint-email
-date: 2026-12-03
+date: 2026-12-11
 description: aws pinpoint-email (Amazon Pinpoint Email) command/cmdlet list.
 ---
 

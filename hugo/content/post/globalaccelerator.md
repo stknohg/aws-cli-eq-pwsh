@@ -1,6 +1,6 @@
 ---
 title: globalaccelerator
-date: 2026-12-03
+date: 2026-12-11
 description: aws globalaccelerator (AWS Global Accelerator) command/cmdlet list.
 ---
 

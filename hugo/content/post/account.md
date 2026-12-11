@@ -1,6 +1,6 @@
 ---
 title: account
-date: 2026-12-03
+date: 2026-12-11
 description: aws account (AWS Account Management) command/cmdlet list.
 ---
 

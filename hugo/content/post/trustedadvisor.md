@@ -1,6 +1,6 @@
 ---
 title: trustedadvisor
-date: 2026-12-03
+date: 2026-12-11
 description: aws trustedadvisor (AWS Trusted Advisor) command/cmdlet list.
 ---
 

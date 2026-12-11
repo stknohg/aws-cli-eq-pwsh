@@ -1,6 +1,6 @@
 ---
 title: mediastore-data
-date: 2026-12-03
+date: 2026-12-11
 description: aws mediastore-data (AWS Elemental MediaStore Data Plane) command/cmdlet list.
 ---
 

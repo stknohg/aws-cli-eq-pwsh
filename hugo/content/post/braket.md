@@ -1,6 +1,6 @@
 ---
 title: braket
-date: 2026-12-03
+date: 2026-12-11
 description: aws braket (Amazon Braket) command/cmdlet list.
 ---
 

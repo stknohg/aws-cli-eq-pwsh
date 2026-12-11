@@ -1,6 +1,6 @@
 ---
 title: connectcampaignsv2
-date: 2026-12-03
+date: 2026-12-11
 description: aws connectcampaignsv2 (Amazon Connect Outbound Campaigns V2) command/cmdlet list.
 ---
 

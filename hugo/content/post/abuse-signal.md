@@ -1,6 +1,6 @@
 ---
 title: abuse-signal
-date: 2026-12-03
+date: 2026-12-11
 description: aws abuse-signal (AWS Abuse Signal API) command/cmdlet list.
 ---
 

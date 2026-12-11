@@ -1,6 +1,6 @@
 ---
 title: application-autoscaling
-date: 2026-12-03
+date: 2026-12-11
 description: aws application-autoscaling (AWS Auto Scaling) command/cmdlet list.
 ---
 

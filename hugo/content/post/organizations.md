@@ -1,6 +1,6 @@
 ---
 title: organizations
-date: 2026-12-03
+date: 2026-12-11
 description: aws organizations (AWS Organizations) command/cmdlet list.
 ---
 
@@ -70,6 +70,7 @@ description: aws organizations (AWS Organizations) command/cmdlet list.
 |[aws organizations put-resource-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/put-resource-policy.html)|[Write-ORGResourcePolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-ORGResourcePolicy.html)|
 |[aws organizations register-delegated-administrator](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/register-delegated-administrator.html)|[Register-ORGDelegatedAdministrator](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-ORGDelegatedAdministrator.html)|
 |[aws organizations remove-account-from-organization](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/remove-account-from-organization.html)|[Remove-ORGAccountFromOrganization](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-ORGAccountFromOrganization.html)|
+|[aws organizations resend-one-time-passcode](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/resend-one-time-passcode.html)|[Send-ORGOneTimePasscode](https://docs.aws.amazon.com/powershell/latest/reference/items/Send-ORGOneTimePasscode.html)|
 |[aws organizations tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/tag-resource.html)|[Add-ORGResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-ORGResourceTag.html)|
 |[aws organizations terminate-responsibility-transfer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/terminate-responsibility-transfer.html)|[Stop-ORGResponsibilityTransfer](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-ORGResponsibilityTransfer.html)|
 |[aws organizations untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/untag-resource.html)|[Remove-ORGResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-ORGResourceTag.html)|

@@ -1,6 +1,6 @@
 ---
 title: securityhub
-date: 2026-12-03
+date: 2026-12-11
 description: aws securityhub (AWS Security Hub CSPM) command/cmdlet list.
 ---
 

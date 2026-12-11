@@ -1,6 +1,6 @@
 ---
 title: amplifygen3
-date: 2026-12-03
+date: 2026-12-11
 description: aws amplifygen3 (AWS Amplify Gen3) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: eks
-date: 2026-12-03
+date: 2026-12-11
 description: aws eks (Amazon Elastic Container Service for Kubernetes) command/cmdlet list.
 ---
 

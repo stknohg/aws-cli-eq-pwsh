@@ -1,6 +1,6 @@
 ---
 title: codeguru-security
-date: 2026-12-03
+date: 2026-12-11
 description: aws codeguru-security (Amazon CodeGuru Security) command/cmdlet list.
 ---
 

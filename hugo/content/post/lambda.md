@@ -1,6 +1,6 @@
 ---
 title: lambda
-date: 2026-12-03
+date: 2026-12-11
 description: aws lambda (AWS Lambda) command/cmdlet list.
 ---
 
@@ -22,6 +22,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda create-event-source-mapping](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-event-source-mapping.html)|[New-LMEventSourceMapping](https://docs.aws.amazon.com/powershell/latest/reference/items/New-LMEventSourceMapping.html)|
 |[aws lambda create-function](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-function.html)|[Publish-LMFunction](https://docs.aws.amazon.com/powershell/latest/reference/items/Publish-LMFunction.html)|
 |[aws lambda create-function-url-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-function-url-config.html)|[New-LMFunctionUrlConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/New-LMFunctionUrlConfig.html)|
+|[aws lambda create-layer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-layer.html)|[New-LMLayer](https://docs.aws.amazon.com/powershell/latest/reference/items/New-LMLayer.html)|
 |[aws lambda delete-alias](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-alias.html)|[Remove-LMAlias](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMAlias.html)|
 |[aws lambda delete-capacity-provider](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-capacity-provider.html)|[Remove-LMCapacityProvider](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMCapacityProvider.html)|
 |[aws lambda delete-code-signing-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-code-signing-config.html)|[Remove-LMCodeSigningConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMCodeSigningConfig.html)|
@@ -32,6 +33,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda delete-function-concurrency](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-function-concurrency.html)|[Remove-LMFunctionConcurrency](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMFunctionConcurrency.html)|
 |[aws lambda delete-function-event-invoke-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-function-event-invoke-config.html)|[Remove-LMFunctionEventInvokeConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMFunctionEventInvokeConfig.html)|
 |[aws lambda delete-function-url-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-function-url-config.html)|[Remove-LMFunctionUrlConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMFunctionUrlConfig.html)|
+|[aws lambda delete-layer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-layer.html)|[Remove-LMLayer](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMLayer.html)|
 |[aws lambda delete-layer-version](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-layer-version.html)|[Remove-LMLayerVersion](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMLayerVersion.html)|
 |[aws lambda delete-provisioned-concurrency-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-provisioned-concurrency-config.html)|[Remove-LMProvisionedConcurrencyConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMProvisionedConcurrencyConfig.html)|
 |[aws lambda delete-resource-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/delete-resource-policy.html)|[Remove-LMResourcePolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-LMResourcePolicy.html)|
@@ -52,6 +54,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda get-function-recursion-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-function-recursion-config.html)|[Get-LMFunctionRecursionConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMFunctionRecursionConfig.html)|
 |[aws lambda get-function-scaling-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-function-scaling-config.html)|[Get-LMFunctionScalingConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMFunctionScalingConfig.html)|
 |[aws lambda get-function-url-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-function-url-config.html)|[Get-LMFunctionUrlConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMFunctionUrlConfig.html)|
+|[aws lambda get-layer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-layer.html)|[Get-LMLayer](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMLayer.html)|
 |[aws lambda get-layer-version](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-layer-version.html)|[Get-LMLayerVersion](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMLayerVersion.html)|
 |[aws lambda get-layer-version-by-arn](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-layer-version-by-arn.html)|[Get-LMLayerVersionByArn](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMLayerVersionByArn.html)|
 |[aws lambda get-layer-version-policy](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-layer-version-policy.html)|[Get-LMLayerVersionPolicy](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMLayerVersionPolicy.html)|
@@ -111,5 +114,6 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda update-function-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/update-function-configuration.html)|[Update-LMFunctionConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-LMFunctionConfiguration.html)|
 |[aws lambda update-function-event-invoke-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/update-function-event-invoke-config.html)|[Update-LMFunctionEventInvokeConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-LMFunctionEventInvokeConfig.html)|
 |[aws lambda update-function-url-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/update-function-url-config.html)|[Update-LMFunctionUrlConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-LMFunctionUrlConfig.html)|
+|[aws lambda update-layer](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/update-layer.html)|[Update-LMLayer](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-LMLayer.html)|
 |[aws lambda wizard](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/wizard.html)||
 

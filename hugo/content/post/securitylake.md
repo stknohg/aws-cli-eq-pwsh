@@ -1,6 +1,6 @@
 ---
 title: securitylake
-date: 2026-12-03
+date: 2026-12-11
 description: aws securitylake (Amazon Security Lake) command/cmdlet list.
 ---
 

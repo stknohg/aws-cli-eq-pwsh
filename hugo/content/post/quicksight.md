@@ -1,6 +1,6 @@
 ---
 title: quicksight
-date: 2026-12-03
+date: 2026-12-11
 description: aws quicksight (Amazon Quick Sight) command/cmdlet list.
 ---
 

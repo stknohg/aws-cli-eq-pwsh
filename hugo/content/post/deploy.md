@@ -1,6 +1,6 @@
 ---
 title: deploy
-date: 2026-12-03
+date: 2026-12-11
 description: aws deploy (AWS CodeDeploy) command/cmdlet list.
 ---
 

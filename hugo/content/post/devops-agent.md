@@ -1,6 +1,6 @@
 ---
 title: devops-agent
-date: 2026-12-03
+date: 2026-12-11
 description: aws devops-agent (AWS DevOps Agent) command/cmdlet list.
 ---
 

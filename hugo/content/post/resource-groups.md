@@ -1,6 +1,6 @@
 ---
 title: resource-groups
-date: 2026-12-03
+date: 2026-12-11
 description: aws resource-groups (AWS Resource Groups) command/cmdlet list.
 ---
 

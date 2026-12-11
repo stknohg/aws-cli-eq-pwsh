@@ -1,6 +1,6 @@
 ---
 title: wickr
-date: 2026-12-03
+date: 2026-12-11
 description: aws wickr (AWS Wickr) command/cmdlet list.
 ---
 
@@ -37,6 +37,7 @@ description: aws wickr (AWS Wickr) command/cmdlet list.
 |[aws wickr get-oidc-info](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-oidc-info.html)|[Get-WICOidcInfo](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICOidcInfo.html)|
 |[aws wickr get-opentdf-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-opentdf-config.html)|[Get-WICOpentdfConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICOpentdfConfig.html)|
 |[aws wickr get-security-group](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-security-group.html)|[Get-WICSecurityGroup](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICSecurityGroup.html)|
+|[aws wickr get-serverless-data-retention-resources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-serverless-data-retention-resources.html)|[Get-WICServerlessDataRetentionResource](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICServerlessDataRetentionResource.html)|
 |[aws wickr get-user](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-user.html)|[Get-WICUser](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICUser.html)|
 |[aws wickr get-users-count](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/get-users-count.html)|[Get-WICUsersCount](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICUsersCount.html)|
 |[aws wickr list-blocked-guest-users](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-blocked-guest-users.html)|[Get-WICBlockedGuestUserList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICBlockedGuestUserList.html)|
@@ -46,10 +47,17 @@ description: aws wickr (AWS Wickr) command/cmdlet list.
 |[aws wickr list-networks](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-networks.html)|[Get-WICNetworkList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICNetworkList.html)|
 |[aws wickr list-security-group-users](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-security-group-users.html)|[Get-WICSecurityGroupUserList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICSecurityGroupUserList.html)|
 |[aws wickr list-security-groups](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-security-groups.html)|[Get-WICSecurityGroupList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICSecurityGroupList.html)|
+|[aws wickr list-tags-for-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-tags-for-resource.html)|[Get-WICResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICResourceTag.html)|
 |[aws wickr list-users](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/list-users.html)|[Get-WICUserList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-WICUserList.html)|
+|[aws wickr put-serverless-data-retention-resources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/put-serverless-data-retention-resources.html)|[Write-WICServerlessDataRetentionResource](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-WICServerlessDataRetentionResource.html)|
 |[aws wickr register-oidc-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/register-oidc-config.html)|[Register-WICOidcConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-WICOidcConfig.html)|
 |[aws wickr register-oidc-config-test](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/register-oidc-config-test.html)|[Register-WICOidcConfigTest](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-WICOidcConfigTest.html)|
 |[aws wickr register-opentdf-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/register-opentdf-config.html)|[Register-WICOpentdfConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-WICOpentdfConfig.html)|
+|[aws wickr register-serverless-data-retention-portfolio](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/register-serverless-data-retention-portfolio.html)|[Register-WICServerlessDataRetentionPortfolio](https://docs.aws.amazon.com/powershell/latest/reference/items/Register-WICServerlessDataRetentionPortfolio.html)|
+|[aws wickr start-serverless-data-retention-bot-device](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/start-serverless-data-retention-bot-device.html)|[Start-WICServerlessDataRetentionBotDevice](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-WICServerlessDataRetentionBotDevice.html)|
+|[aws wickr stop-data-retention-bot-device](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/stop-data-retention-bot-device.html)|[Stop-WICDataRetentionBotDevice](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-WICDataRetentionBotDevice.html)|
+|[aws wickr tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/tag-resource.html)|[Add-WICResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-WICResourceTag.html)|
+|[aws wickr untag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/untag-resource.html)|[Remove-WICResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-WICResourceTag.html)|
 |[aws wickr update-bot](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/update-bot.html)|[Update-WICBot](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-WICBot.html)|
 |[aws wickr update-data-retention](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/update-data-retention.html)|[Update-WICDataRetention](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-WICDataRetention.html)|
 |[aws wickr update-guest-user](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/wickr/update-guest-user.html)|[Update-WICGuestUser](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-WICGuestUser.html)|

@@ -1,6 +1,6 @@
 ---
 title: athena
-date: 2026-12-03
+date: 2026-12-11
 description: aws athena (Amazon Athena) command/cmdlet list.
 ---
 

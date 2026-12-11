@@ -1,6 +1,6 @@
 ---
 title: iotsitewise
-date: 2026-12-03
+date: 2026-12-11
 description: aws iotsitewise (Amazon IoT SiteWise) command/cmdlet list.
 ---
 
@@ -55,6 +55,7 @@ description: aws iotsitewise (Amazon IoT SiteWise) command/cmdlet list.
 |[aws iotsitewise delete-dataset](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-dataset.html)|[Remove-IOTSWDataset](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWDataset.html)|
 |[aws iotsitewise delete-gateway](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-gateway.html)|[Remove-IOTSWGateway](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWGateway.html)|
 |[aws iotsitewise delete-pipeline](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-pipeline.html)|[Remove-IOTSWPipeline](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWPipeline.html)|
+|[aws iotsitewise delete-pipeline-execution-artifacts](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-pipeline-execution-artifacts.html)|[Remove-IOTSWPipelineExecutionArtifact](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWPipelineExecutionArtifact.html)|
 |[aws iotsitewise delete-portal](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-portal.html)|[Remove-IOTSWPortal](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWPortal.html)|
 |[aws iotsitewise delete-project](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-project.html)|[Remove-IOTSWProject](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWProject.html)|
 |[aws iotsitewise delete-task](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/delete-task.html)|[Remove-IOTSWTask](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-IOTSWTask.html)|
@@ -141,6 +142,7 @@ description: aws iotsitewise (Amazon IoT SiteWise) command/cmdlet list.
 |[aws iotsitewise put-default-encryption-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/put-default-encryption-configuration.html)|[Write-IOTSWDefaultEncryptionConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-IOTSWDefaultEncryptionConfiguration.html)|
 |[aws iotsitewise put-logging-options](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/put-logging-options.html)|[Write-IOTSWLoggingOption](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-IOTSWLoggingOption.html)|
 |[aws iotsitewise put-storage-configuration](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/put-storage-configuration.html)|[Write-IOTSWStorageConfiguration](https://docs.aws.amazon.com/powershell/latest/reference/items/Write-IOTSWStorageConfiguration.html)|
+|[aws iotsitewise redrive-pipeline-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/redrive-pipeline-execution.html)|[Restart-IOTSWPipelineExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Restart-IOTSWPipelineExecution.html)|
 |[aws iotsitewise start-pipeline-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/start-pipeline-execution.html)|[Start-IOTSWPipelineExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-IOTSWPipelineExecution.html)|
 |[aws iotsitewise start-query](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/start-query.html)|[Start-IOTSWQueryExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-IOTSWQueryExecution.html)|
 |[aws iotsitewise start-search](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iotsitewise/start-search.html)|[Start-IOTSWSearch](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-IOTSWSearch.html)|

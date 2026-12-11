@@ -1,6 +1,6 @@
 ---
 title: internetmonitor
-date: 2026-12-03
+date: 2026-12-11
 description: aws internetmonitor (Amazon CloudWatch Internet Monitor) command/cmdlet list.
 ---
 

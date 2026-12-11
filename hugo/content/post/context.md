@@ -1,6 +1,6 @@
 ---
 title: context
-date: 2026-12-03
+date: 2026-12-11
 description: aws context (AWS Context) command/cmdlet list.
 ---
 

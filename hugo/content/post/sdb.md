@@ -1,6 +1,6 @@
 ---
 title: sdb
-date: 2026-12-03
+date: 2026-12-11
 description: aws sdb (Amazon SimpleDB) command/cmdlet list.
 ---
 

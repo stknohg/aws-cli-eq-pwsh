@@ -1,6 +1,6 @@
 ---
 title: chime-sdk-identity
-date: 2026-12-03
+date: 2026-12-11
 description: aws chime-sdk-identity (Amazon Chime) command/cmdlet list.
 ---
 

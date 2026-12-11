@@ -1,6 +1,6 @@
 ---
 title: schemas
-date: 2026-12-03
+date: 2026-12-11
 description: aws schemas (AWS EventBridge Schemas) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: inspector2
-date: 2026-12-03
+date: 2026-12-11
 description: aws inspector2 (Amazon Inspector) command/cmdlet list.
 ---
 

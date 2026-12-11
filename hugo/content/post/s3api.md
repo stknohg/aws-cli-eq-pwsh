@@ -1,6 +1,6 @@
 ---
 title: s3api
-date: 2026-12-03
+date: 2026-12-11
 description: aws s3api (Amazon S3) command/cmdlet list.
 ---
 

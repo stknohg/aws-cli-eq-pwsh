@@ -1,6 +1,6 @@
 ---
 title: aiops
-date: 2026-12-03
+date: 2026-12-11
 description: aws aiops (Amazon AI Operations) command/cmdlet list.
 ---
 

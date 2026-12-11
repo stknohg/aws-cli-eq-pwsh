@@ -1,6 +1,6 @@
 ---
 title: cognito-sync
-date: 2026-12-03
+date: 2026-12-11
 description: aws cognito-sync (Amazon Cognito Sync) command/cmdlet list.
 ---
 

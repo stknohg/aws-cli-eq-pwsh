@@ -1,6 +1,6 @@
 ---
 title: dax
-date: 2026-12-03
+date: 2026-12-11
 description: aws dax (Amazon DynamoDB Accelerator) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: iotthingsgraph
-date: 2026-12-03
+date: 2026-12-11
 description: aws iotthingsgraph (AWS IoT Things Graph) command/cmdlet list.
 ---
 

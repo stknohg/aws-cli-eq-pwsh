@@ -1,6 +1,6 @@
 ---
 title: drs
-date: 2026-12-03
+date: 2026-12-11
 description: aws drs (AWS Elastic Disaster Recovery) command/cmdlet list.
 ---
 

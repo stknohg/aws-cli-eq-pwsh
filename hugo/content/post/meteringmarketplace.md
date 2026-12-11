@@ -1,6 +1,6 @@
 ---
 title: meteringmarketplace
-date: 2026-12-03
+date: 2026-12-11
 description: aws meteringmarketplace (AWS Marketplace Metering Service) command/cmdlet list.
 ---
 

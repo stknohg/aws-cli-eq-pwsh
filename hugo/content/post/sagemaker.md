@@ -1,6 +1,6 @@
 ---
 title: sagemaker
-date: 2026-12-03
+date: 2026-12-11
 description: aws sagemaker (Amazon SageMaker) command/cmdlet list.
 ---
 
@@ -461,6 +461,7 @@ description: aws sagemaker (Amazon SageMaker) command/cmdlet list.
 |[aws sagemaker update-project](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-project.html)|[Update-SMProject](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMProject.html)|
 |[aws sagemaker update-space](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-space.html)|[Update-SMSpace](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMSpace.html)|
 |[aws sagemaker update-training-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-training-job.html)|[Update-SMTrainingJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMTrainingJob.html)|
+|[aws sagemaker update-training-plan](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-training-plan.html)|[Update-SMTrainingPlan](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMTrainingPlan.html)|
 |[aws sagemaker update-trial](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-trial.html)|[Update-SMTrial](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMTrial.html)|
 |[aws sagemaker update-trial-component](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-trial-component.html)|[Update-SMTrialComponent](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMTrialComponent.html)|
 |[aws sagemaker update-user-profile](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/sagemaker/update-user-profile.html)|[Update-SMUserProfile](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-SMUserProfile.html)|

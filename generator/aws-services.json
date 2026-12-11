@@ -1919,6 +1919,12 @@
     "Url": "https://partnercentral.awspartner.com/",
     "Note": ""
   },
+  "partnercentral-analytics": {
+    "Prefix": "PCAN",
+    "Name": "AWS Partner Central Analytics Service",
+    "Url": "https://partnercentral.awspartner.com/",
+    "Note": ""
+  },
   "partnercentral-benefits": {
     "Prefix": "PCB",
     "Name": "AWS Partner Central Benefits Service",
@@ -2543,6 +2549,12 @@
     "Url": "https://aws.amazon.com/systems-manager/",
     "Note": ""
   },
+  "sso": {
+    "Prefix": "SSO",
+    "Name": "AWS Single Sign-On",
+    "Url": "https://aws.amazon.com/single-sign-on/",
+    "Note": ""
+  },
   "sso-admin": {
     "Prefix": "SSOADMN",
     "Name": "AWS Single Sign-On",
@@ -2555,10 +2567,10 @@
     "Url": "https://aws.amazon.com/single-sign-on/",
     "Note": ""
   },
-  "sso": {
-    "Prefix": "SSO",
-    "Name": "AWS Single Sign-On",
-    "Url": "https://aws.amazon.com/single-sign-on/",
+  "startups": {
+    "Prefix": "STUP",
+    "Name": "AWS Startups",
+    "Url": "https://aws.amazon.com/startups/",
     "Note": ""
   },
   "stepfunctions": {

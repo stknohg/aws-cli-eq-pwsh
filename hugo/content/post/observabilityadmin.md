@@ -1,6 +1,6 @@
 ---
 title: observabilityadmin
-date: 2026-12-11
+date: 2026-12-25
 description: aws observabilityadmin (Amazon CloudWatch Observability Admin Service) command/cmdlet list.
 ---
 

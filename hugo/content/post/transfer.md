@@ -1,6 +1,6 @@
 ---
 title: transfer
-date: 2026-12-11
+date: 2026-12-25
 description: aws transfer (AWS Transfer Family) command/cmdlet list.
 ---
 

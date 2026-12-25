@@ -1,6 +1,6 @@
 ---
 title: partnercentral-account
-date: 2026-12-11
+date: 2026-12-25
 description: aws partnercentral-account (AWS Partner Central Account Service) command/cmdlet list.
 ---
 

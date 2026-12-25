@@ -1,6 +1,6 @@
 ---
 title: AWS CLI -eq PowerShell
-date: 2026-12-11
+date: 2026-12-25
 description: This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 ---
 
@@ -8,8 +8,8 @@ This is the lists of AWS PowerShell Cmdlets equivalent to AWS CLI commands.
 
 ### Version
 
-* [AWS CLI](https://aws.amazon.com/cli/): 2.43.7 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
-* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.356 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
+* [AWS CLI](https://aws.amazon.com/cli/): 2.44.8 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst))
+* [AWS Tools for PowerShell](https://aws.amazon.com/powershell/): 5.0.365 ([CHANGELOG](https://raw.githubusercontent.com/aws/aws-tools-for-powershell/master/changelogs/CHANGELOG.ALL.md))
 
 ### Contents
 
@@ -112,6 +112,8 @@ This site is created by automatic generation. For that reason, some content may 
 |[AWS CloudTrail](https://aws.amazon.com/cloudtrail/)|[cloudtrail-data]({{%relref "post/cloudtrail-data.md" %}})|CTD|Data Service|
 |[Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)|[cloudwatch]({{%relref "post/cloudwatch.md" %}})|CW||
 |[Amazon CloudWatch Omni](https://aws.amazon.com/cloudwatch/omni/)|[cloudwatchomni]({{%relref "post/cloudwatchomni.md" %}})|CWOM||
+|[AWS IAM Cross Organization Delegation and Access](https://aws.amazon.com/iam/)|[coda]({{%relref "post/coda.md" %}})|CODA||
+|[AWS IAM Cross Organization Delegation and Access](https://aws.amazon.com/iam/)|[coda-access]({{%relref "post/coda-access.md" %}})|CODAAC||
 |[AWS Artifact](https://aws.amazon.com/artifact/)|[codeartifact]({{%relref "post/codeartifact.md" %}})|CA||
 |[AWS CodeBuild](https://aws.amazon.com/codebuild/)|[codebuild]({{%relref "post/codebuild.md" %}})|CB||
 |[Amazon CodeCatalyst](https://aws.amazon.com/codecatalyst/)|[codecatalyst]({{%relref "post/codecatalyst.md" %}})|CCAT||

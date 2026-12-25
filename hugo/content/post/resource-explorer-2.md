@@ -1,6 +1,6 @@
 ---
 title: resource-explorer-2
-date: 2026-12-11
+date: 2026-12-25
 description: aws resource-explorer-2 (AWS Resource Explorer) command/cmdlet list.
 ---
 

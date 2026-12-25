@@ -1,6 +1,6 @@
 ---
 title: resourcegroupstaggingapi
-date: 2026-12-11
+date: 2026-12-25
 description: aws resourcegroupstaggingapi (AWS Resource Groups Tagging) command/cmdlet list.
 ---
 

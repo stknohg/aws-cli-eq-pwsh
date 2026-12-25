@@ -1,6 +1,6 @@
 ---
 title: billingconductor
-date: 2026-12-11
+date: 2026-12-25
 description: aws billingconductor (AWS Billing Conductor) command/cmdlet list.
 ---
 

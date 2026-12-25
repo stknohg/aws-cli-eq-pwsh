@@ -1,6 +1,6 @@
 ---
 title: partnercentral-channel
-date: 2026-12-11
+date: 2026-12-25
 description: aws partnercentral-channel (AWS Partner Central Channel Service) command/cmdlet list.
 ---
 

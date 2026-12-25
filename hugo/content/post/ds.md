@@ -1,6 +1,6 @@
 ---
 title: ds
-date: 2026-12-11
+date: 2026-12-25
 description: aws ds (AWS Directory Service) command/cmdlet list.
 ---
 

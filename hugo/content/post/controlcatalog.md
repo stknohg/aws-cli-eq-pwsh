@@ -1,6 +1,6 @@
 ---
 title: controlcatalog
-date: 2026-12-11
+date: 2026-12-25
 description: aws controlcatalog (AWS Control Catalog) command/cmdlet list.
 ---
 

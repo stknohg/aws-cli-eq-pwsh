@@ -1,6 +1,6 @@
 ---
 title: network-security-manager
-date: 2026-12-11
+date: 2026-12-25
 description: aws network-security-manager (AWS Network Security Manager) command/cmdlet list.
 ---
 

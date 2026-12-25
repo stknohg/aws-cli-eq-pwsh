@@ -1,6 +1,6 @@
 ---
 title: elasticache
-date: 2026-12-11
+date: 2026-12-25
 description: aws elasticache (Amazon ElastiCache) command/cmdlet list.
 ---
 

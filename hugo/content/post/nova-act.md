@@ -1,6 +1,6 @@
 ---
 title: nova-act
-date: 2026-12-11
+date: 2026-12-25
 description: aws nova-act (Amazon Nova Act) command/cmdlet list.
 ---
 

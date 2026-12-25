@@ -1,6 +1,6 @@
 ---
 title: ssm-quicksetup
-date: 2026-12-11
+date: 2026-12-25
 description: aws ssm-quicksetup (AWS Systems Manager Quick Setup) command/cmdlet list.
 ---
 

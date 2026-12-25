@@ -1,6 +1,6 @@
 ---
 title: entityresolution
-date: 2026-12-11
+date: 2026-12-25
 description: aws entityresolution (AWS Entity Resolution) command/cmdlet list.
 ---
 

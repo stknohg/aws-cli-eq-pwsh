@@ -1,6 +1,6 @@
 ---
 title: databrew
-date: 2026-12-11
+date: 2026-12-25
 description: aws databrew (AWS Glue DataBrew) command/cmdlet list.
 ---
 

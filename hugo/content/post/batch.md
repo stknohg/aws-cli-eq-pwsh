@@ -1,6 +1,6 @@
 ---
 title: batch
-date: 2026-12-11
+date: 2026-12-25
 description: aws batch (AWS Batch) command/cmdlet list.
 ---
 

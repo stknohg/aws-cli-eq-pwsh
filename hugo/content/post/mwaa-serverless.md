@@ -1,6 +1,6 @@
 ---
 title: mwaa-serverless
-date: 2026-12-11
+date: 2026-12-25
 description: aws mwaa-serverless (Amazon Managed Workflows for Apache Airflow Serverless) command/cmdlet list.
 ---
 

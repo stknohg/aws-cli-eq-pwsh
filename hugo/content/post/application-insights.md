@@ -1,6 +1,6 @@
 ---
 title: application-insights
-date: 2026-12-11
+date: 2026-12-25
 description: aws application-insights (Amazon CloudWatch Application Insights) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: lexv2-runtime
-date: 2026-12-11
+date: 2026-12-25
 description: aws lexv2-runtime (Amazon Lex) command/cmdlet list.
 ---
 

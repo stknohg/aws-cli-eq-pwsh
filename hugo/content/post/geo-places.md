@@ -1,6 +1,6 @@
 ---
 title: geo-places
-date: 2026-12-11
+date: 2026-12-25
 description: aws geo-places (Amazon Location Service Places V2) command/cmdlet list.
 ---
 

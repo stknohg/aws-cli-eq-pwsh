@@ -1,6 +1,6 @@
 ---
 title: simpledbv2
-date: 2026-12-11
+date: 2026-12-25
 description: aws simpledbv2 (Amazon SimpleDB) command/cmdlet list.
 ---
 

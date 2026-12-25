@@ -1,6 +1,6 @@
 ---
 title: outposts
-date: 2026-12-11
+date: 2026-12-25
 description: aws outposts (AWS Outposts) command/cmdlet list.
 ---
 

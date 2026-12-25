@@ -1,6 +1,6 @@
 ---
 title: appsync
-date: 2026-12-11
+date: 2026-12-25
 description: aws appsync (AWS AppSync) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: route53resolver
-date: 2026-12-11
+date: 2026-12-25
 description: aws route53resolver (Amazon Route 53 Resolver) command/cmdlet list.
 ---
 

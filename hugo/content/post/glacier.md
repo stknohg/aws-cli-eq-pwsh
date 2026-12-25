@@ -1,6 +1,6 @@
 ---
 title: glacier
-date: 2026-12-11
+date: 2026-12-25
 description: aws glacier (Amazon S3 Glacier) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: pi
-date: 2026-12-11
+date: 2026-12-25
 description: aws pi (AWS Performance Insights) command/cmdlet list.
 ---
 

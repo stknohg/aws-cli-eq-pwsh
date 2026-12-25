@@ -1,6 +1,6 @@
 ---
 title: controltower
-date: 2026-12-11
+date: 2026-12-25
 description: aws controltower (AWS Control Tower) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: s3files
-date: 2026-12-11
+date: 2026-12-25
 description: aws s3files (Amazon S3 Files) command/cmdlet list.
 ---
 

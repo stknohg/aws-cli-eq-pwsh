@@ -1,6 +1,6 @@
 ---
 title: route53-recovery-readiness
-date: 2026-12-11
+date: 2026-12-25
 description: aws route53-recovery-readiness (Amazon Route 53 Application Recovery Controller) command/cmdlet list.
 ---
 

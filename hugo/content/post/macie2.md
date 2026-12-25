@@ -1,6 +1,6 @@
 ---
 title: macie2
-date: 2026-12-11
+date: 2026-12-25
 description: aws macie2 (Amazon Macie) command/cmdlet list.
 ---
 

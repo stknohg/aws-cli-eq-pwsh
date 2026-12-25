@@ -1,6 +1,6 @@
 ---
 title: artifact
-date: 2026-12-11
+date: 2026-12-25
 description: aws artifact (AWS Artifact) command/cmdlet list.
 ---
 

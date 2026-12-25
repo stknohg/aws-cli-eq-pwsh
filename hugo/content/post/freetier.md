@@ -1,6 +1,6 @@
 ---
 title: freetier
-date: 2026-12-11
+date: 2026-12-25
 description: aws freetier (AWS Free Tier GetFreeTierUsage API) command/cmdlet list.
 ---
 

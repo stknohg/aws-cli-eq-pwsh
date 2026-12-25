@@ -1,6 +1,6 @@
 ---
 title: serverlessrepo
-date: 2026-12-11
+date: 2026-12-25
 description: aws serverlessrepo (AWS Serverless Application Repository) command/cmdlet list.
 ---
 

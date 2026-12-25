@@ -1,6 +1,6 @@
 ---
 title: appmonetization
-date: 2026-12-11
+date: 2026-12-25
 description: aws appmonetization (AWS App Monetization) command/cmdlet list.
 ---
 

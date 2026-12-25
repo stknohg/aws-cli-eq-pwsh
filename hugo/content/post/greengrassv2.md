@@ -1,6 +1,6 @@
 ---
 title: greengrassv2
-date: 2026-12-11
+date: 2026-12-25
 description: aws greengrassv2 (AWS IoT Greengrass) command/cmdlet list.
 ---
 

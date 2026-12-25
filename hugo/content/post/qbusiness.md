@@ -1,6 +1,6 @@
 ---
 title: qbusiness
-date: 2026-12-11
+date: 2026-12-25
 description: aws qbusiness (Amazon Q for Your Business) command/cmdlet list.
 ---
 

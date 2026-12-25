@@ -1,6 +1,6 @@
 ---
 title: eks-auth
-date: 2026-12-11
+date: 2026-12-25
 description: aws eks-auth (EKS Pod Identity) command/cmdlet list.
 ---
 

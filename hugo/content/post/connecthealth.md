@@ -1,6 +1,6 @@
 ---
 title: connecthealth
-date: 2026-12-11
+date: 2026-12-25
 description: aws connecthealth (Amazon Connect Health) command/cmdlet list.
 ---
 

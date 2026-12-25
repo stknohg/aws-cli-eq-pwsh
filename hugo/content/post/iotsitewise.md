@@ -1,6 +1,6 @@
 ---
 title: iotsitewise
-date: 2026-12-11
+date: 2026-12-25
 description: aws iotsitewise (Amazon IoT SiteWise) command/cmdlet list.
 ---
 

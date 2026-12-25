@@ -1,6 +1,6 @@
 ---
 title: iot-jobs-data
-date: 2026-12-11
+date: 2026-12-25
 description: aws iot-jobs-data (AWS IoT Jobs) command/cmdlet list.
 ---
 

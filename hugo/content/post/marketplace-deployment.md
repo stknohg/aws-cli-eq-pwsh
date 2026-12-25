@@ -1,6 +1,6 @@
 ---
 title: marketplace-deployment
-date: 2026-12-11
+date: 2026-12-25
 description: aws marketplace-deployment (AWS Marketplace Deployment Service) command/cmdlet list.
 ---
 

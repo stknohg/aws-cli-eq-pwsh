@@ -1,6 +1,6 @@
 ---
 title: connect-contact-lens
-date: 2026-12-11
+date: 2026-12-25
 description: aws connect-contact-lens (Contact Lens for Amazon Connect) command/cmdlet list.
 ---
 

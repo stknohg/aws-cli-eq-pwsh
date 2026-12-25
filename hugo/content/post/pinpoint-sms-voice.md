@@ -1,6 +1,6 @@
 ---
 title: pinpoint-sms-voice
-date: 2026-12-11
+date: 2026-12-25
 description: aws pinpoint-sms-voice (Amazon Pinpoint SMS and Voice Messaging) command/cmdlet list.
 ---
 

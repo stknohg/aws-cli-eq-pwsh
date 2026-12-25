@@ -1,6 +1,6 @@
 ---
 title: imagebuilder
-date: 2026-12-11
+date: 2026-12-25
 description: aws imagebuilder (EC2 Image Builder) command/cmdlet list.
 ---
 

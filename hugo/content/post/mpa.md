@@ -1,6 +1,6 @@
 ---
 title: mpa
-date: 2026-12-11
+date: 2026-12-25
 description: aws mpa (Multi-party approval for AWS Organizations) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: lambda
-date: 2026-12-11
+date: 2026-12-25
 description: aws lambda (AWS Lambda) command/cmdlet list.
 ---
 
@@ -15,6 +15,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |----|----|
 |[aws lambda add-layer-version-permission](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/add-layer-version-permission.html)|[Add-LMLayerVersionPermission](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LMLayerVersionPermission.html)|
 |[aws lambda add-permission](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/add-permission.html)|[Add-LMPermission](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LMPermission.html)|
+|[aws lambda cancel-durable-execution-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/cancel-durable-execution-job.html)|[Stop-LMDurableExecutionJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-LMDurableExecutionJob.html)|
 |[aws lambda checkpoint-durable-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/checkpoint-durable-execution.html)|[Checkpoint-LMDurableExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Checkpoint-LMDurableExecution.html)|
 |[aws lambda create-alias](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-alias.html)|[New-LMAlias](https://docs.aws.amazon.com/powershell/latest/reference/items/New-LMAlias.html)|
 |[aws lambda create-capacity-provider](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/create-capacity-provider.html)|[New-LMCapacityProvider](https://docs.aws.amazon.com/powershell/latest/reference/items/New-LMCapacityProvider.html)|
@@ -44,6 +45,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda get-code-signing-config](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-code-signing-config.html)|[Get-LMCodeSigningConfig](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMCodeSigningConfig.html)|
 |[aws lambda get-durable-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-durable-execution.html)|[Get-LMDurableExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecution.html)|
 |[aws lambda get-durable-execution-history](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-durable-execution-history.html)|[Get-LMDurableExecutionHistory](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecutionHistory.html)|
+|[aws lambda get-durable-execution-job](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-durable-execution-job.html)|[Get-LMDurableExecutionJob](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecutionJob.html)|
 |[aws lambda get-durable-execution-state](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-durable-execution-state.html)|[Get-LMDurableExecutionState](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecutionState.html)|
 |[aws lambda get-event-source-mapping](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-event-source-mapping.html)|[Get-LMEventSourceMapping](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMEventSourceMapping.html)|
 |[aws lambda get-function](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/get-function.html)|[Get-LMFunction](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMFunction.html)|
@@ -67,6 +69,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda list-aliases](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-aliases.html)|[Get-LMAliasList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMAliasList.html)|
 |[aws lambda list-capacity-providers](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-capacity-providers.html)|[Get-LMCapacityProviderList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMCapacityProviderList.html)|
 |[aws lambda list-code-signing-configs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-code-signing-configs.html)|[Get-LMCodeSigningConfigList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMCodeSigningConfigList.html)|
+|[aws lambda list-durable-execution-jobs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-durable-execution-jobs.html)|[Get-LMDurableExecutionJobList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecutionJobList.html)|
 |[aws lambda list-durable-executions-by-function](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-durable-executions-by-function.html)|[Get-LMDurableExecutionsByFunctionList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMDurableExecutionsByFunctionList.html)|
 |[aws lambda list-event-source-mappings](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-event-source-mappings.html)|[Get-LMEventSourceMappingList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMEventSourceMappingList.html)|
 |[aws lambda list-function-event-invoke-configs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/list-function-event-invoke-configs.html)|[Get-LMFunctionEventInvokeConfigList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-LMFunctionEventInvokeConfigList.html)|
@@ -100,6 +103,7 @@ description: aws lambda (AWS Lambda) command/cmdlet list.
 |[aws lambda send-durable-execution-callback-heartbeat](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/send-durable-execution-callback-heartbeat.html)|[Send-LMDurableExecutionCallbackHeartbeat](https://docs.aws.amazon.com/powershell/latest/reference/items/Send-LMDurableExecutionCallbackHeartbeat.html)|
 |[aws lambda send-durable-execution-callback-success](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/send-durable-execution-callback-success.html)|[Send-LMDurableExecutionCallbackSuccess](https://docs.aws.amazon.com/powershell/latest/reference/items/Send-LMDurableExecutionCallbackSuccess.html)|
 |[aws lambda stop-durable-execution](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/stop-durable-execution.html)|[Stop-LMDurableExecution](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-LMDurableExecution.html)|
+|[aws lambda stop-durable-executions-by-function](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/stop-durable-executions-by-function.html)|[Stop-LMDurableExecutionsByFunction](https://docs.aws.amazon.com/powershell/latest/reference/items/Stop-LMDurableExecutionsByFunction.html)|
 |[aws lambda tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/tag-resource.html)|[Add-LMResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LMResourceTag.html)|
 |[aws lambda tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/tag-resource.html)|[Add-LMVM2ResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LMVM2ResourceTag.html)|
 |[aws lambda tag-resource](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lambda/tag-resource.html)|[Add-LWEBResourceTag](https://docs.aws.amazon.com/powershell/latest/reference/items/Add-LWEBResourceTag.html)|

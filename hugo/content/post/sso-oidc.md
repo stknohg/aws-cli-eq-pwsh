@@ -1,6 +1,6 @@
 ---
 title: sso-oidc
-date: 2026-12-11
+date: 2026-12-25
 description: aws sso-oidc (AWS Single Sign-On OIDC) command/cmdlet list.
 ---
 

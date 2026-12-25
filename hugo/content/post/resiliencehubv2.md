@@ -1,6 +1,6 @@
 ---
 title: resiliencehubv2
-date: 2026-12-11
+date: 2026-12-25
 description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 ---
 
@@ -22,6 +22,8 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 create-service-function-resources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-service-function-resources.html)|[New-RH2ServiceFunctionResource](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2ServiceFunctionResource.html)|
 |[aws resiliencehubv2 create-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-system.html)|[New-RH2System](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2System.html)|
 |[aws resiliencehubv2 create-test](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-test.html)|[New-RH2Test](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2Test.html)|
+|[aws resiliencehubv2 create-test-template](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-test-template.html)|[New-RH2TestTemplate](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2TestTemplate.html)|
+|[aws resiliencehubv2 create-test-template-version](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-test-template-version.html)|[New-RH2TestTemplateVersion](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2TestTemplateVersion.html)|
 |[aws resiliencehubv2 create-user-journey](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/create-user-journey.html)|[New-RH2UserJourney](https://docs.aws.amazon.com/powershell/latest/reference/items/New-RH2UserJourney.html)|
 |[aws resiliencehubv2 delete-assertion](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-assertion.html)|[Remove-RH2Assertion](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2Assertion.html)|
 |[aws resiliencehubv2 delete-input-source](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-input-source.html)|[Remove-RH2InputSource](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2InputSource.html)|
@@ -32,6 +34,7 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 delete-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-system.html)|[Remove-RH2System](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2System.html)|
 |[aws resiliencehubv2 delete-test](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-test.html)|[Remove-RH2Test](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2Test.html)|
 |[aws resiliencehubv2 delete-test-sources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-test-sources.html)|[Remove-RH2TestSource](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2TestSource.html)|
+|[aws resiliencehubv2 delete-test-template](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-test-template.html)|[Remove-RH2TestTemplate](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2TestTemplate.html)|
 |[aws resiliencehubv2 delete-user-journey](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/delete-user-journey.html)|[Remove-RH2UserJourney](https://docs.aws.amazon.com/powershell/latest/reference/items/Remove-RH2UserJourney.html)|
 |[aws resiliencehubv2 get-dependency-insights](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-dependency-insights.html)|[Get-RH2DependencyInsight](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2DependencyInsight.html)|
 |[aws resiliencehubv2 get-failure-mode-finding](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/get-failure-mode-finding.html)|[Get-RH2FailureModeFinding](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2FailureModeFinding.html)|
@@ -70,6 +73,7 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 list-test-run-sources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-run-sources.html)|[Get-RH2TestRunSourceList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestRunSourceList.html)|
 |[aws resiliencehubv2 list-test-runs](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-runs.html)|[Get-RH2TestRunList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestRunList.html)|
 |[aws resiliencehubv2 list-test-sources](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-sources.html)|[Get-RH2TestSourceList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestSourceList.html)|
+|[aws resiliencehubv2 list-test-template-versions](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-template-versions.html)|[Get-RH2TestTemplateVersionList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestTemplateVersionList.html)|
 |[aws resiliencehubv2 list-test-templates](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-test-templates.html)|[Get-RH2TestTemplateList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestTemplateList.html)|
 |[aws resiliencehubv2 list-tests](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-tests.html)|[Get-RH2TestList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2TestList.html)|
 |[aws resiliencehubv2 list-user-journeys](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/list-user-journeys.html)|[Get-RH2UserJourneyList](https://docs.aws.amazon.com/powershell/latest/reference/items/Get-RH2UserJourneyList.html)|
@@ -89,5 +93,6 @@ description: aws resiliencehubv2 (AWS Resilience Hub) command/cmdlet list.
 |[aws resiliencehubv2 update-service-function](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/update-service-function.html)|[Update-RH2ServiceFunction](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-RH2ServiceFunction.html)|
 |[aws resiliencehubv2 update-system](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/update-system.html)|[Update-RH2System](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-RH2System.html)|
 |[aws resiliencehubv2 update-test](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/update-test.html)|[Update-RH2Test](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-RH2Test.html)|
+|[aws resiliencehubv2 update-test-template](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/update-test-template.html)|[Update-RH2TestTemplate](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-RH2TestTemplate.html)|
 |[aws resiliencehubv2 update-user-journey](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/resiliencehubv2/update-user-journey.html)|[Update-RH2UserJourney](https://docs.aws.amazon.com/powershell/latest/reference/items/Update-RH2UserJourney.html)|
 

@@ -1,6 +1,6 @@
 ---
 title: networkmanager
-date: 2026-12-11
+date: 2026-12-25
 description: aws networkmanager (AWS Transit Gateway network manager) command/cmdlet list.
 ---
 

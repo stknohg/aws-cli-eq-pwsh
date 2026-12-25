@@ -1,6 +1,6 @@
 ---
 title: marketplace-entitlement
-date: 2026-12-11
+date: 2026-12-25
 description: aws marketplace-entitlement (AWS Marketplace Entitlement Service) command/cmdlet list.
 ---
 

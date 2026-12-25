@@ -1,6 +1,6 @@
 ---
 title: kinesisvideo
-date: 2026-12-11
+date: 2026-12-25
 description: aws kinesisvideo (Amazon Kinesis) command/cmdlet list.
 ---
 

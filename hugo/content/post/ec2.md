@@ -1,6 +1,6 @@
 ---
 title: ec2
-date: 2026-12-11
+date: 2026-12-25
 description: aws ec2 (Amazon EC2) command/cmdlet list.
 ---
 
@@ -754,6 +754,7 @@ description: aws ec2 (Amazon EC2) command/cmdlet list.
 |[aws ec2 modify-public-ip-dns-name-options](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-public-ip-dns-name-options.html)|[Edit-EC2PublicIpDnsNameOption](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2PublicIpDnsNameOption.html)|
 |[aws ec2 modify-reserved-instances](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-reserved-instances.html)|[Edit-EC2ReservedInstance](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2ReservedInstance.html)|
 |[aws ec2 modify-route-server](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-route-server.html)|[Edit-EC2RouteServer](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2RouteServer.html)|
+|[aws ec2 modify-security-group-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-security-group-attribute.html)|[Edit-EC2SecurityGroupAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2SecurityGroupAttribute.html)|
 |[aws ec2 modify-security-group-rules](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-security-group-rules.html)|[Edit-EC2SecurityGroupRule](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2SecurityGroupRule.html)|
 |[aws ec2 modify-snapshot-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-snapshot-attribute.html)|[Edit-EC2SnapshotAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2SnapshotAttribute.html)|
 |[aws ec2 modify-snapshot-tier](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/modify-snapshot-tier.html)|[Edit-EC2SnapshotTier](https://docs.aws.amazon.com/powershell/latest/reference/items/Edit-EC2SnapshotTier.html)|
@@ -842,6 +843,7 @@ description: aws ec2 (Amazon EC2) command/cmdlet list.
 |[aws ec2 reset-image-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/reset-image-attribute.html)|[Reset-EC2ImageAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Reset-EC2ImageAttribute.html)|
 |[aws ec2 reset-instance-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/reset-instance-attribute.html)|[Reset-EC2InstanceAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Reset-EC2InstanceAttribute.html)|
 |[aws ec2 reset-network-interface-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/reset-network-interface-attribute.html)|[Reset-EC2NetworkInterfaceAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Reset-EC2NetworkInterfaceAttribute.html)|
+|[aws ec2 reset-security-group-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/reset-security-group-attribute.html)|[Reset-EC2SecurityGroupAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Reset-EC2SecurityGroupAttribute.html)|
 |[aws ec2 reset-snapshot-attribute](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/reset-snapshot-attribute.html)|[Reset-EC2SnapshotAttribute](https://docs.aws.amazon.com/powershell/latest/reference/items/Reset-EC2SnapshotAttribute.html)|
 |[aws ec2 restore-address-to-classic](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/restore-address-to-classic.html)|[Restore-EC2AddressToClassic](https://docs.aws.amazon.com/powershell/latest/reference/items/Restore-EC2AddressToClassic.html)|
 |[aws ec2 restore-image-from-recycle-bin](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/restore-image-from-recycle-bin.html)|[Restore-EC2ImageFromRecycleBin](https://docs.aws.amazon.com/powershell/latest/reference/items/Restore-EC2ImageFromRecycleBin.html)|

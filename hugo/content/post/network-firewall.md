@@ -1,6 +1,6 @@
 ---
 title: network-firewall
-date: 2026-12-11
+date: 2026-12-25
 description: aws network-firewall (AWS Network Firewall) command/cmdlet list.
 ---
 

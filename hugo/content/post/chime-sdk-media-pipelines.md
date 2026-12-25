@@ -1,6 +1,6 @@
 ---
 title: chime-sdk-media-pipelines
-date: 2026-12-11
+date: 2026-12-25
 description: aws chime-sdk-media-pipelines (Amazon Chime) command/cmdlet list.
 ---
 

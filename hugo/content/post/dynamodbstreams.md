@@ -1,6 +1,6 @@
 ---
 title: dynamodbstreams
-date: 2026-12-11
+date: 2026-12-25
 description: aws dynamodbstreams (Amazon DynamoDB Streams) command/cmdlet list.
 ---
 

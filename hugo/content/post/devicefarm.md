@@ -1,6 +1,6 @@
 ---
 title: devicefarm
-date: 2026-12-11
+date: 2026-12-25
 description: aws devicefarm (AWS Device Farm) command/cmdlet list.
 ---
 

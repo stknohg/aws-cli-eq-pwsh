@@ -1,6 +1,6 @@
 ---
 title: ec2-instance-connect
-date: 2026-12-11
+date: 2026-12-25
 description: aws ec2-instance-connect (AWS EC2 Connect Service) command/cmdlet list.
 ---
 

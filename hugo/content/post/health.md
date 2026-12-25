@@ -1,6 +1,6 @@
 ---
 title: health
-date: 2026-12-11
+date: 2026-12-25
 description: aws health (AWS Health) command/cmdlet list.
 ---
 

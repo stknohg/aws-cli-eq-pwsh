@@ -1,6 +1,6 @@
 ---
 title: snow-device-management
-date: 2026-12-11
+date: 2026-12-25
 description: aws snow-device-management (Amazon Web Services Snow Device Management) command/cmdlet list.
 ---
 

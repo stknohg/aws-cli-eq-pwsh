@@ -1,6 +1,6 @@
 ---
 title: ssm-sap
-date: 2026-12-11
+date: 2026-12-25
 description: aws ssm-sap (AWS Systems Manager for SAP) command/cmdlet list.
 ---
 

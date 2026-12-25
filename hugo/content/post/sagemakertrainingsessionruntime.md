@@ -1,6 +1,6 @@
 ---
 title: sagemakertrainingsessionruntime
-date: 2026-12-11
+date: 2026-12-25
 description: aws sagemakertrainingsessionruntime (Amazon SageMaker Training Session Runtime) command/cmdlet list.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: secretsmanager
-date: 2026-12-11
+date: 2026-12-25
 description: aws secretsmanager (AWS Secrets Manager) command/cmdlet list.
 ---
 

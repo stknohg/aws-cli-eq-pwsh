@@ -1,6 +1,6 @@
 ---
 title: cost-optimization-hub
-date: 2026-12-11
+date: 2026-12-25
 description: aws cost-optimization-hub (AWS Cost Optimization Hub) command/cmdlet list.
 ---
 

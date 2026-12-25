@@ -1,6 +1,6 @@
 ---
 title: ebs
-date: 2026-12-11
+date: 2026-12-25
 description: aws ebs (Amazon Elastic Block Store) command/cmdlet list.
 ---
 

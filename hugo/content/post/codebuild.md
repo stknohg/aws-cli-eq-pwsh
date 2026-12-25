@@ -1,6 +1,6 @@
 ---
 title: codebuild
-date: 2026-12-11
+date: 2026-12-25
 description: aws codebuild (AWS CodeBuild) command/cmdlet list.
 ---
 

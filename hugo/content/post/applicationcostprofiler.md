@@ -1,6 +1,6 @@
 ---
 title: applicationcostprofiler
-date: 2026-12-11
+date: 2026-12-25
 description: aws applicationcostprofiler (AWS Application Cost Profiler) command/cmdlet list.
 ---
 

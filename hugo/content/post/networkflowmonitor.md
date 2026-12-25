@@ -1,6 +1,6 @@
 ---
 title: networkflowmonitor
-date: 2026-12-11
+date: 2026-12-25
 description: aws networkflowmonitor (Amazon CloudWatch Network Flow Monitor) command/cmdlet list.
 ---
 

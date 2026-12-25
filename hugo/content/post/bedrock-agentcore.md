@@ -1,6 +1,6 @@
 ---
 title: bedrock-agentcore
-date: 2026-12-11
+date: 2026-12-25
 description: aws bedrock-agentcore (Amazon Bedrock AgentCore) command/cmdlet list.
 ---
 
@@ -78,7 +78,6 @@ description: aws bedrock-agentcore (Amazon Bedrock AgentCore) command/cmdlet lis
 |[aws bedrock-agentcore process-payment](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/process-payment.html)|[Invoke-BACPayment](https://docs.aws.amazon.com/powershell/latest/reference/items/Invoke-BACPayment.html)|
 |[aws bedrock-agentcore retrieve-memory-records](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/retrieve-memory-records.html)|[Invoke-BACMemoryRecord](https://docs.aws.amazon.com/powershell/latest/reference/items/Invoke-BACMemoryRecord.html)|
 |[aws bedrock-agentcore save-browser-session-profile](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/save-browser-session-profile.html)|[Save-BACBrowserSessionProfile](https://docs.aws.amazon.com/powershell/latest/reference/items/Save-BACBrowserSessionProfile.html)|
-|[aws bedrock-agentcore search-registry-records](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/search-registry-records.html)|[Search-BACRegistryRecord](https://docs.aws.amazon.com/powershell/latest/reference/items/Search-BACRegistryRecord.html)|
 |[aws bedrock-agentcore start-batch-evaluation](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/start-batch-evaluation.html)|[Start-BACBatchEvaluation](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-BACBatchEvaluation.html)|
 |[aws bedrock-agentcore start-browser-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/start-browser-session.html)|[Start-BACBrowserSession](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-BACBrowserSession.html)|
 |[aws bedrock-agentcore start-code-interpreter-session](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/bedrock-agentcore/start-code-interpreter-session.html)|[Start-BACCodeInterpreterSession](https://docs.aws.amazon.com/powershell/latest/reference/items/Start-BACCodeInterpreterSession.html)|

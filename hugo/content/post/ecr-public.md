@@ -1,6 +1,6 @@
 ---
 title: ecr-public
-date: 2026-12-11
+date: 2026-12-25
 description: aws ecr-public (Amazon Elastic Container Registry Public) command/cmdlet list.
 ---
 

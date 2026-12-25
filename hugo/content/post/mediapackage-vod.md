@@ -1,6 +1,6 @@
 ---
 title: mediapackage-vod
-date: 2026-12-11
+date: 2026-12-25
 description: aws mediapackage-vod (AWS Elemental MediaPackage VOD) command/cmdlet list.
 ---
 

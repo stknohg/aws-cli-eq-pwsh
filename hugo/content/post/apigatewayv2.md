@@ -1,6 +1,6 @@
 ---
 title: apigatewayv2
-date: 2026-12-11
+date: 2026-12-25
 description: aws apigatewayv2 (Amazon API Gateway) command/cmdlet list.
 ---
 

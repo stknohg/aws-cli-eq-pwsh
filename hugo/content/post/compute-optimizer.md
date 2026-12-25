@@ -1,6 +1,6 @@
 ---
 title: compute-optimizer
-date: 2026-12-11
+date: 2026-12-25
 description: aws compute-optimizer (AWS Compute Optimizer) command/cmdlet list.
 ---
 

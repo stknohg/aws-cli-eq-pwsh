@@ -1,6 +1,6 @@
 ---
 title: partnercentral-analytics
-date: 2026-12-11
+date: 2026-12-25
 description: aws partnercentral-analytics (AWS Partner Central Analytics Service) command/cmdlet list.
 ---
 

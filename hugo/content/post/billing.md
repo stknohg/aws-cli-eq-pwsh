@@ -1,6 +1,6 @@
 ---
 title: billing
-date: 2026-12-11
+date: 2026-12-25
 description: aws billing (AWS Billing) command/cmdlet list.
 ---
 

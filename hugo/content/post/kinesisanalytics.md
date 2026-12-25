@@ -1,6 +1,6 @@
 ---
 title: kinesisanalytics
-date: 2026-12-11
+date: 2026-12-25
 description: aws kinesisanalytics (Amazon Kinesis) command/cmdlet list.
 ---
 

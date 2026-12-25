@@ -1,6 +1,6 @@
 ---
 title: synthetics
-date: 2026-12-11
+date: 2026-12-25
 description: aws synthetics (Amazon CloudWatch Synthetics) command/cmdlet list.
 ---
 

@@ -551,6 +551,18 @@
     "Url": "https://aws.amazon.com/cloudwatch/omni/",
     "Note": ""
   },
+  "coda": {
+    "Prefix": "CODA",
+    "Name": "AWS IAM Cross Organization Delegation and Access",
+    "Url": "https://aws.amazon.com/iam/",
+    "Note": ""
+  },
+  "coda-access": {
+    "Prefix": "CODAAC",
+    "Name": "AWS IAM Cross Organization Delegation and Access",
+    "Url": "https://aws.amazon.com/iam/",
+    "Note": ""
+  },
   "codeartifact": {
     "Prefix": "CA",
     "Name": "AWS Artifact",

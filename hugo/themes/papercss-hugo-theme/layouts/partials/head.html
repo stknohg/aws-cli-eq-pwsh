@@ -6,7 +6,7 @@
   {{ hugo.Generator }}
   <link rel="canonical" href="{{ .Permalink }}">
 
-  {{ $summary := trim (.Params.description | plainify | htmlUnescape) "\n\r" | default .Title }}
+  {{ $summary := trim (.Description | plainify | htmlUnescape) "\n\r" | default .Title }}
   {{ $ogType := "article" }}
   {{ $ogImage := "img/og-image.png" | absURL }}
   {{ if .IsHome }}
